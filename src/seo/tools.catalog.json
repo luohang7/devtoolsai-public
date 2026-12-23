@@ -1,0 +1,1824 @@
+{
+  "tools": [
+    {
+      "dir": "ascii-text-drawer",
+      "path": "/ascii-text-drawer",
+      "i18nKey": "ascii-text-drawer",
+      "name": "ASCII Art Text Generator",
+      "description": "Create ASCII art text with many fonts and styles.",
+      "keywords": [
+        "ascii",
+        "asciiart",
+        "text",
+        "drawer"
+      ],
+      "category": "Text",
+      "redirectFrom": []
+    },
+    {
+      "dir": "integer-base-converter",
+      "path": "/base-converter",
+      "i18nKey": "base-converter",
+      "name": "Integer base converter",
+      "description": "Convert a number between different bases (decimal, hexadecimal, binary, octal, base64, ...).",
+      "keywords": [
+        "integer",
+        "number",
+        "base",
+        "conversion",
+        "decimal",
+        "hexadecimal",
+        "binary",
+        "octal",
+        "base64"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "base64-file-converter",
+      "path": "/base64-file-converter",
+      "i18nKey": "base64-file-converter",
+      "name": "Base64 file converter",
+      "description": "Convert a string, file, or image into its base64 representation.",
+      "keywords": [
+        "base64",
+        "converter",
+        "upload",
+        "image",
+        "file",
+        "conversion",
+        "web",
+        "data",
+        "format"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "base64-string-converter",
+      "path": "/base64-string-converter",
+      "i18nKey": "base64-string-converter",
+      "name": "Base64 string encoder/decoder",
+      "description": "Simply encode and decode strings into their base64 representation.",
+      "keywords": [
+        "base64",
+        "converter",
+        "conversion",
+        "web",
+        "data",
+        "format",
+        "atob",
+        "btoa"
+      ],
+      "category": "Converter",
+      "redirectFrom": [
+        "/file-to-base64",
+        "/base64-converter"
+      ]
+    },
+    {
+      "dir": "basic-auth-generator",
+      "path": "/basic-auth-generator",
+      "i18nKey": "basic-auth-generator",
+      "name": "Basic auth generator",
+      "description": "Generate a base64 basic auth header from a username and password.",
+      "keywords": [
+        "basic",
+        "auth",
+        "generator",
+        "username",
+        "password",
+        "base64",
+        "authentication",
+        "header",
+        "authorization"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "bcrypt",
+      "path": "/bcrypt",
+      "i18nKey": "bcrypt",
+      "name": "Bcrypt",
+      "description": "Hash and compare text strings using bcrypt. Bcrypt is a password-hashing function based on the Blowfish cipher.",
+      "keywords": [
+        "bcrypt",
+        "hash",
+        "compare",
+        "password",
+        "salt",
+        "round",
+        "storage",
+        "crypto"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "benchmark-builder",
+      "path": "/benchmark-builder",
+      "i18nKey": "benchmark-builder",
+      "name": "Benchmark builder",
+      "description": "Easily compare execution time of tasks with this very simple online benchmark builder.",
+      "keywords": [
+        "benchmark",
+        "builder",
+        "execution",
+        "duration",
+        "mean",
+        "variance"
+      ],
+      "category": "Measurement",
+      "redirectFrom": []
+    },
+    {
+      "dir": "bip39-generator",
+      "path": "/bip39-generator",
+      "i18nKey": "bip39-generator",
+      "name": "BIP39 passphrase generator",
+      "description": "Generate a BIP39 passphrase from an existing or random mnemonic, or get the mnemonic from the passphrase.",
+      "keywords": [
+        "BIP39",
+        "passphrase",
+        "generator",
+        "mnemonic",
+        "entropy"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "camera-recorder",
+      "path": "/camera-recorder",
+      "i18nKey": "camera-recorder",
+      "name": "Camera recorder",
+      "description": "Take a picture or record a video from your webcam or camera.",
+      "keywords": [
+        "camera",
+        "recoder"
+      ],
+      "category": "Images and videos",
+      "redirectFrom": []
+    },
+    {
+      "dir": "case-converter",
+      "path": "/case-converter",
+      "i18nKey": "case-converter",
+      "name": "Case converter",
+      "description": "Transform the case of a string and choose between different formats.",
+      "keywords": [
+        "case",
+        "converter",
+        "camelCase",
+        "capitalCase",
+        "constantCase",
+        "dotCase",
+        "headerCase",
+        "noCase",
+        "paramCase",
+        "pascalCase",
+        "pathCase",
+        "sentenceCase",
+        "snakeCase"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "chmod-calculator",
+      "path": "/chmod-calculator",
+      "i18nKey": "chmod-calculator",
+      "name": "Chmod calculator",
+      "description": "Compute your chmod permissions and commands with this online chmod calculator.",
+      "keywords": [
+        "chmod",
+        "calculator",
+        "file",
+        "permission",
+        "files",
+        "directory",
+        "folder",
+        "recursive",
+        "generator",
+        "octal"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "chronometer",
+      "path": "/chronometer",
+      "i18nKey": "chronometer",
+      "name": "Chronometer",
+      "description": "Measure elapsed time with a simple, accurate browser stopwatch.",
+      "keywords": [
+        "chronometer",
+        "time",
+        "lap",
+        "duration",
+        "measure",
+        "pause",
+        "resume",
+        "stopwatch"
+      ],
+      "category": "Measurement",
+      "redirectFrom": []
+    },
+    {
+      "dir": "color-converter",
+      "path": "/color-converter",
+      "i18nKey": "color-converter",
+      "name": "Color converter",
+      "description": "Convert colors between different formats (hex, rgb, hsl, and CSS name).",
+      "keywords": [
+        "color",
+        "converter"
+      ],
+      "category": "Converter",
+      "redirectFrom": [
+        "/color-picker-converter"
+      ]
+    },
+    {
+      "dir": "crontab-generator",
+      "path": "/crontab-generator",
+      "i18nKey": "crontab-generator",
+      "name": "Crontab generator",
+      "description": "Validate and generate crontab and get the human-readable description of the cron schedule.",
+      "keywords": [
+        "crontab",
+        "generator",
+        "cronjob",
+        "cron",
+        "schedule",
+        "parse",
+        "expression",
+        "year",
+        "month",
+        "week",
+        "day",
+        "minute",
+        "second"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "curl-to-code",
+      "path": "/curl-to-code",
+      "i18nKey": "curl-to-code",
+      "name": "cURL to Code",
+      "description": "Convert curl commands into fetch, Axios, or Python requests snippets.",
+      "keywords": [
+        "curl",
+        "fetch",
+        "axios",
+        "python",
+        "requests",
+        "http",
+        "converter"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "date-time-converter",
+      "path": "/date-converter",
+      "i18nKey": "date-converter",
+      "name": "Date-time converter",
+      "description": "Convert date and time into various formats.",
+      "keywords": [
+        "date",
+        "time",
+        "converter",
+        "iso",
+        "utc",
+        "timezone",
+        "year",
+        "month",
+        "day",
+        "minute",
+        "seconde"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "device-information",
+      "path": "/device-information",
+      "i18nKey": "device-information",
+      "name": "Device information",
+      "description": "Get information about your current device (screen size, pixel ratio, user agent, ...).",
+      "keywords": [
+        "device",
+        "information",
+        "screen",
+        "pixel",
+        "ratio",
+        "status",
+        "data",
+        "computer",
+        "size",
+        "user",
+        "agent"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "docker-run-to-docker-compose-converter",
+      "path": "/docker-run-to-docker-compose-converter",
+      "i18nKey": "docker-run-to-docker-compose-converter",
+      "name": "Docker run to Docker compose converter",
+      "description": "Transforms \"docker run\" commands into docker-compose files!",
+      "keywords": [
+        "docker",
+        "run",
+        "compose",
+        "yaml",
+        "yml",
+        "convert",
+        "deamon"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "email-normalizer",
+      "path": "/email-normalizer",
+      "i18nKey": "email-normalizer",
+      "name": "Email normalizer",
+      "description": "Normalize email addresses to a standard format for easier comparison. Useful for deduplication and data cleaning.",
+      "keywords": [
+        "email",
+        "normalizer"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "emoji-picker",
+      "path": "/emoji-picker",
+      "i18nKey": "emoji-picker",
+      "name": "Emoji picker",
+      "description": "Copy and paste emojis easily and get the Unicode and code point values of each emoji.",
+      "keywords": [
+        "emoji",
+        "picker",
+        "unicode",
+        "copy",
+        "paste"
+      ],
+      "category": "Text",
+      "redirectFrom": []
+    },
+    {
+      "dir": "encryption",
+      "path": "/encryption",
+      "i18nKey": "encryption",
+      "name": "Encrypt / decrypt text",
+      "description": "Encrypt clear text and decrypt ciphertext using crypto algorithms like AES, TripleDES, Rabbit or RC4.",
+      "keywords": [
+        "cypher",
+        "encipher",
+        "text",
+        "AES",
+        "TripleDES",
+        "Rabbit",
+        "RC4"
+      ],
+      "category": "Crypto",
+      "redirectFrom": [
+        "/cypher"
+      ]
+    },
+    {
+      "dir": "eta-calculator",
+      "path": "/eta-calculator",
+      "i18nKey": "eta-calculator",
+      "name": "ETA calculator",
+      "description": "An ETA (Estimated Time of Arrival) calculator to determine the approximate end time of a task, for example, the end time and duration of a file download.",
+      "keywords": [
+        "eta",
+        "calculator",
+        "estimated",
+        "time",
+        "arrival",
+        "average"
+      ],
+      "category": "Math",
+      "redirectFrom": []
+    },
+    {
+      "dir": "git-memo",
+      "path": "/git-memo",
+      "i18nKey": "git-memo",
+      "name": "Git cheatsheet",
+      "description": "Git is a decentralized version management software. With this cheatsheet, you will have quick access to the most common git commands.",
+      "keywords": [
+        "git",
+        "push",
+        "force",
+        "pull",
+        "commit",
+        "amend",
+        "rebase",
+        "merge",
+        "reset",
+        "soft",
+        "hard",
+        "lease"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "hash-text",
+      "path": "/hash-text",
+      "i18nKey": "hash-text",
+      "name": "Hash text",
+      "description": "Hash a text string using the function you need: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 or RIPEMD160.",
+      "keywords": [
+        "hash",
+        "digest",
+        "crypto",
+        "security",
+        "text",
+        "MD5",
+        "SHA1",
+        "SHA256",
+        "SHA224",
+        "SHA512",
+        "SHA384",
+        "SHA3",
+        "RIPEMD160"
+      ],
+      "category": "Crypto",
+      "redirectFrom": [
+        "/hash"
+      ]
+    },
+    {
+      "dir": "hmac-generator",
+      "path": "/hmac-generator",
+      "i18nKey": "hmac-generator",
+      "name": "HMAC generator",
+      "description": "Computes a hash-based message authentication code (HMAC) using a secret key and your favorite hashing function.",
+      "keywords": [
+        "hmac",
+        "generator",
+        "MD5",
+        "SHA1",
+        "SHA256",
+        "SHA224",
+        "SHA512",
+        "SHA384",
+        "SHA3",
+        "RIPEMD160"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "html-entities",
+      "path": "/html-entities",
+      "i18nKey": "html-entities",
+      "name": "Escape HTML entities",
+      "description": "Escape or unescape HTML entities (replace characters like <, >, &, \" and ' with their HTML version).",
+      "keywords": [
+        "html",
+        "entities",
+        "escape",
+        "unescape",
+        "special",
+        "characters",
+        "tags"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "html-wysiwyg-editor",
+      "path": "/html-wysiwyg-editor",
+      "i18nKey": "html-wysiwyg-editor",
+      "name": "HTML WYSIWYG editor",
+      "description": "Online, feature-rich WYSIWYG HTML editor which generates the source code of the content immediately.",
+      "keywords": [
+        "html",
+        "wysiwyg",
+        "editor",
+        "p",
+        "ul",
+        "ol",
+        "converter",
+        "live"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "http-status-codes",
+      "path": "/http-status-codes",
+      "i18nKey": "http-status-codes",
+      "name": "HTTP status codes",
+      "description": "The list of all HTTP status codes, their names, and their meaning.",
+      "keywords": [
+        "http",
+        "status",
+        "codes"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "iban-validator-and-parser",
+      "path": "/iban-validator-and-parser",
+      "i18nKey": "iban-validator-and-parser",
+      "name": "IBAN validator and parser",
+      "description": "Validate and parse IBAN numbers. Check if an IBAN is valid and get the country, BBAN, if it is a QR-IBAN and the IBAN friendly format.",
+      "keywords": [
+        "iban",
+        "validator",
+        "and",
+        "parser",
+        "bic",
+        "bank"
+      ],
+      "category": "Data",
+      "redirectFrom": []
+    },
+    {
+      "dir": "ipv4-address-converter",
+      "path": "/ipv4-address-converter",
+      "i18nKey": "ipv4-address-converter",
+      "name": "IPv4 address converter",
+      "description": "Convert an IP address into decimal, binary, hexadecimal, or even an IPv6 representation of it.",
+      "keywords": [
+        "ipv4",
+        "address",
+        "converter",
+        "decimal",
+        "hexadecimal",
+        "binary",
+        "ipv6"
+      ],
+      "category": "Network",
+      "redirectFrom": []
+    },
+    {
+      "dir": "ipv4-range-expander",
+      "path": "/ipv4-range-expander",
+      "i18nKey": "ipv4-range-expander",
+      "name": "IPv4 range expander",
+      "description": "Given a start and an end IPv4 address, this tool calculates a valid IPv4 subnet along with its CIDR notation.",
+      "keywords": [
+        "ipv4",
+        "range",
+        "expander",
+        "subnet",
+        "creator",
+        "cidr"
+      ],
+      "category": "Network",
+      "redirectFrom": []
+    },
+    {
+      "dir": "ipv4-subnet-calculator",
+      "path": "/ipv4-subnet-calculator",
+      "i18nKey": "ipv4-subnet-calculator",
+      "name": "IPv4 subnet calculator",
+      "description": "Parse your IPv4 CIDR blocks and get all the info you need about your subnet.",
+      "keywords": [
+        "ipv4",
+        "subnet",
+        "calculator",
+        "mask",
+        "network",
+        "cidr",
+        "netmask",
+        "bitmask",
+        "broadcast",
+        "address"
+      ],
+      "category": "Network",
+      "redirectFrom": []
+    },
+    {
+      "dir": "ipv6-ula-generator",
+      "path": "/ipv6-ula-generator",
+      "i18nKey": "ipv6-ula-generator",
+      "name": "IPv6 ULA generator",
+      "description": "Generate your own local, non-routable IP addresses for your network according to RFC4193.",
+      "keywords": [
+        "ipv6",
+        "ula",
+        "generator",
+        "rfc4193",
+        "network",
+        "private"
+      ],
+      "category": "Network",
+      "redirectFrom": []
+    },
+    {
+      "dir": "json-diff",
+      "path": "/json-diff",
+      "i18nKey": "json-diff",
+      "name": "JSON diff",
+      "description": "Compare two JSON objects and get the differences between them.",
+      "keywords": [
+        "json",
+        "diff",
+        "compare",
+        "difference",
+        "object",
+        "data"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "json-minify",
+      "path": "/json-minify",
+      "i18nKey": "json-minify",
+      "name": "JSON minify",
+      "description": "Minify and compress your JSON by removing unnecessary whitespace.",
+      "keywords": [
+        "json",
+        "minify",
+        "format"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "json-viewer",
+      "path": "/json-prettify",
+      "i18nKey": "json-prettify",
+      "name": "JSON prettify and format",
+      "description": "Prettify your JSON string into a friendly, human-readable format.",
+      "keywords": [
+        "json",
+        "viewer",
+        "prettify",
+        "format"
+      ],
+      "category": "Development",
+      "redirectFrom": [
+        "/json-viewer"
+      ]
+    },
+    {
+      "dir": "json-to-csv",
+      "path": "/json-to-csv",
+      "i18nKey": "json-to-csv",
+      "name": "JSON to CSV",
+      "description": "Convert JSON to CSV with automatic header detection.",
+      "keywords": [
+        "json",
+        "to",
+        "csv",
+        "convert"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "json-to-toml",
+      "path": "/json-to-toml",
+      "i18nKey": "json-to-toml",
+      "name": "JSON to TOML",
+      "description": "Parse and convert JSON to TOML.",
+      "keywords": [
+        "json",
+        "parse",
+        "toml",
+        "convert",
+        "transform"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "json-to-types",
+      "path": "/json-to-types",
+      "i18nKey": "json-to-types",
+      "name": "JSON to Types",
+      "description": "Convert JSON into TypeScript, Go, Pydantic, or Zod types without leaving the browser.",
+      "keywords": [
+        "json",
+        "typescript",
+        "go",
+        "pydantic",
+        "zod",
+        "schema",
+        "types",
+        "interface"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "json-to-xml",
+      "path": "/json-to-xml",
+      "i18nKey": "json-to-xml",
+      "name": "JSON to XML",
+      "description": "Convert JSON to XML.",
+      "keywords": [
+        "json",
+        "xml"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "json-to-yaml-converter",
+      "path": "/json-to-yaml-converter",
+      "i18nKey": "json-to-yaml-converter",
+      "name": "JSON to YAML converter",
+      "description": "Simply convert JSON to YAML with this online live converter.",
+      "keywords": [
+        "yaml",
+        "to",
+        "json"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "jwt-parser",
+      "path": "/jwt-parser",
+      "i18nKey": "jwt-parser",
+      "name": "JWT parser",
+      "description": "Parse and decode your JSON Web Token (JWT) and display its content.",
+      "keywords": [
+        "jwt",
+        "parser",
+        "decode",
+        "typ",
+        "alg",
+        "iss",
+        "sub",
+        "aud",
+        "exp",
+        "nbf",
+        "iat",
+        "jti",
+        "json",
+        "web",
+        "token"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "keycode-info",
+      "path": "/keycode-info",
+      "i18nKey": "keycode-info",
+      "name": "Keycode info",
+      "description": "Find the JavaScript keycode, code, location, and modifiers of any pressed key.",
+      "keywords": [
+        "keycode",
+        "info",
+        "code",
+        "javascript",
+        "event",
+        "keycodes",
+        "which",
+        "keyboard",
+        "press",
+        "modifier",
+        "alt",
+        "ctrl",
+        "meta",
+        "shift"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "list-converter",
+      "path": "/list-converter",
+      "i18nKey": "list-converter",
+      "name": "List converter",
+      "description": "This tool can process column-based data and apply various changes (transpose, add prefix and suffix, reverse list, sort list, lowercase values, truncate values) to each row.",
+      "keywords": [
+        "list",
+        "converter",
+        "sort",
+        "reverse",
+        "prefix",
+        "suffix",
+        "lowercase",
+        "truncate"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "llm-json-fixer",
+      "path": "/llm-json-fixer",
+      "i18nKey": "llm-json-fixer",
+      "name": "Dirty JSON Fixer",
+      "description": "Repair malformed JSON from LLM output, including Markdown fences, comments, trailing commas, and truncated streams.",
+      "keywords": [
+        "json",
+        "llm",
+        "fixer",
+        "repair",
+        "formatter",
+        "gpt",
+        "claude",
+        "dirty json"
+      ],
+      "category": "AI & LLM",
+      "redirectFrom": []
+    },
+    {
+      "dir": "llm-schema-generator",
+      "path": "/llm-schema-generator",
+      "i18nKey": "llm-schema-generator",
+      "name": "LLM Schema Generator",
+      "description": "Turn sample JSON into OpenAI, Anthropic, Gemini, and JSON Schema definitions for structured outputs.",
+      "keywords": [
+        "json schema",
+        "openai",
+        "anthropic",
+        "gemini",
+        "structured output",
+        "function calling",
+        "llm"
+      ],
+      "category": "AI & LLM",
+      "redirectFrom": []
+    },
+    {
+      "dir": "llm-token-counter",
+      "path": "/llm-token-counter",
+      "i18nKey": "llm-token-counter",
+      "name": "LLM Token Counter",
+      "description": "Estimate tokens and compare prompt costs across major LLM families in your browser.",
+      "keywords": [
+        "llm",
+        "token",
+        "counter",
+        "cost",
+        "gpt",
+        "claude",
+        "gemini",
+        "deepseek",
+        "pricing"
+      ],
+      "category": "AI & LLM",
+      "redirectFrom": []
+    },
+    {
+      "dir": "lorem-ipsum-generator",
+      "path": "/lorem-ipsum-generator",
+      "i18nKey": "lorem-ipsum-generator",
+      "name": "Lorem ipsum generator",
+      "description": "Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a document or a typeface without relying on meaningful content.",
+      "keywords": [
+        "lorem",
+        "ipsum",
+        "dolor",
+        "sit",
+        "amet",
+        "placeholder",
+        "text",
+        "filler",
+        "random",
+        "generator"
+      ],
+      "category": "Text",
+      "redirectFrom": []
+    },
+    {
+      "dir": "mac-address-generator",
+      "path": "/mac-address-generator",
+      "i18nKey": "mac-address-generator",
+      "name": "MAC address generator",
+      "description": "Enter the quantity and prefix. MAC addresses will be generated in your chosen case (uppercase or lowercase).",
+      "keywords": [
+        "mac",
+        "address",
+        "generator",
+        "random",
+        "prefix"
+      ],
+      "category": "Network",
+      "redirectFrom": []
+    },
+    {
+      "dir": "mac-address-lookup",
+      "path": "/mac-address-lookup",
+      "i18nKey": "mac-address-lookup",
+      "name": "MAC address lookup",
+      "description": "Find the vendor and manufacturer of a device by its MAC address.",
+      "keywords": [
+        "mac",
+        "address",
+        "lookup",
+        "vendor",
+        "parser",
+        "manufacturer"
+      ],
+      "category": "Network",
+      "redirectFrom": []
+    },
+    {
+      "dir": "markdown-to-html",
+      "path": "/markdown-to-html",
+      "i18nKey": "markdown-to-html",
+      "name": "Markdown to HTML",
+      "description": "Convert Markdown to HTML and allow printing as PDF.",
+      "keywords": [
+        "markdown",
+        "html",
+        "converter",
+        "pdf"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "math-evaluator",
+      "path": "/math-evaluator",
+      "i18nKey": "math-evaluator",
+      "name": "Math evaluator",
+      "description": "A calculator for evaluating mathematical expressions. You can use functions like sqrt, cos, sin, abs, etc.",
+      "keywords": [
+        "math",
+        "evaluator",
+        "calculator",
+        "expression",
+        "abs",
+        "acos",
+        "acosh",
+        "acot",
+        "acoth",
+        "acsc",
+        "acsch",
+        "asec",
+        "asech",
+        "asin",
+        "asinh",
+        "atan",
+        "atan2",
+        "atanh",
+        "cos",
+        "cosh",
+        "cot",
+        "coth",
+        "csc",
+        "csch",
+        "sec",
+        "sech",
+        "sin",
+        "sinh",
+        "sqrt",
+        "tan",
+        "tanh"
+      ],
+      "category": "Math",
+      "redirectFrom": []
+    },
+    {
+      "dir": "mcp-config-validator",
+      "path": "/mcp-config-validator",
+      "i18nKey": "mcp-config-validator",
+      "name": "MCP Config Validator",
+      "description": "Validate, lint, and build MCP JSON configs for Cursor, Claude Desktop, and remote servers.",
+      "keywords": [
+        "mcp",
+        "cursor",
+        "claude",
+        "config",
+        "validator",
+        "agent",
+        "model context protocol"
+      ],
+      "category": "AI & LLM",
+      "redirectFrom": []
+    },
+    {
+      "dir": "mime-types",
+      "path": "/mime-types",
+      "i18nKey": "mime-types",
+      "name": "MIME types",
+      "description": "Convert MIME types to file extensions and vice versa.",
+      "keywords": [
+        "mime",
+        "types",
+        "extension",
+        "content",
+        "type"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "numeronym-generator",
+      "path": "/numeronym-generator",
+      "i18nKey": "numeronym-generator",
+      "name": "Numeronym generator",
+      "description": "A numeronym is a word where a number is used to form an abbreviation. For example, \"i18n\" is a numeronym of \"internationalization\" where 18 stands for the number of letters between the first i and the last n in the word.",
+      "keywords": [
+        "numeronym",
+        "generator",
+        "abbreviation",
+        "i18n",
+        "a11y",
+        "l10n"
+      ],
+      "category": "Text",
+      "redirectFrom": []
+    },
+    {
+      "dir": "meta-tag-generator",
+      "path": "/og-meta-generator",
+      "i18nKey": "og-meta-generator",
+      "name": "Open graph meta generator",
+      "description": "Generate Open Graph and social media HTML meta tags for your website.",
+      "keywords": [
+        "meta",
+        "tag",
+        "generator",
+        "social",
+        "title",
+        "description",
+        "image",
+        "share",
+        "online",
+        "website",
+        "open",
+        "graph",
+        "og"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "otp-code-generator-and-validator",
+      "path": "/otp-generator",
+      "i18nKey": "otp-generator",
+      "name": "OTP code generator",
+      "description": "Generate and validate time-based OTP (one-time password) for multi-factor authentication.",
+      "keywords": [
+        "otp",
+        "code",
+        "generator",
+        "validator",
+        "one",
+        "time",
+        "password",
+        "authentication",
+        "MFA",
+        "mobile",
+        "device",
+        "security",
+        "TOTP",
+        "Time",
+        "HMAC"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "password-strength-analyser",
+      "path": "/password-strength-analyser",
+      "i18nKey": "password-strength-analyser",
+      "name": "Password strength analyzer",
+      "description": "Discover the strength of your password with this client-side-only password strength analyzer and crack time estimation tool.",
+      "keywords": [
+        "password",
+        "strength",
+        "analyser",
+        "and",
+        "crack",
+        "time",
+        "estimation",
+        "brute",
+        "force",
+        "attack",
+        "entropy",
+        "cracking",
+        "hash",
+        "hashing",
+        "algorithm",
+        "algorithms",
+        "md5",
+        "sha1",
+        "sha256",
+        "sha512",
+        "bcrypt",
+        "scrypt",
+        "argon2",
+        "argon2id",
+        "argon2i",
+        "argon2d"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "pdf-signature-checker",
+      "path": "/pdf-signature-checker",
+      "i18nKey": "pdf-signature-checker",
+      "name": "PDF signature checker",
+      "description": "Verify the signatures of a PDF file. A signed PDF file contains one or more signatures that may be used to determine whether the contents of the file have been altered since the file was signed.",
+      "keywords": [
+        "pdf",
+        "signature",
+        "checker",
+        "verify",
+        "validate",
+        "sign"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "percentage-calculator",
+      "path": "/percentage-calculator",
+      "i18nKey": "percentage-calculator",
+      "name": "Percentage calculator",
+      "description": "Easily calculate percentages from one value to another, or from a percentage to a value.",
+      "keywords": [
+        "percentage",
+        "calculator",
+        "calculate",
+        "value",
+        "number",
+        "%"
+      ],
+      "category": "Math",
+      "redirectFrom": []
+    },
+    {
+      "dir": "phone-parser-and-formatter",
+      "path": "/phone-parser-and-formatter",
+      "i18nKey": "phone-parser-and-formatter",
+      "name": "Phone parser and formatter",
+      "description": "Parse, validate and format phone numbers. Get information about the phone number, like the country code, type, etc.",
+      "keywords": [
+        "phone",
+        "parser",
+        "formatter",
+        "validate",
+        "format",
+        "number",
+        "telephone",
+        "mobile",
+        "cell",
+        "international",
+        "national"
+      ],
+      "category": "Data",
+      "redirectFrom": []
+    },
+    {
+      "dir": "prompt-template-editor",
+      "path": "/prompt-template-editor",
+      "i18nKey": "prompt-template-editor",
+      "name": "Prompt Template Editor",
+      "description": "Fill named prompt template placeholders, preview the result, and compress redundant wording.",
+      "keywords": [
+        "prompt",
+        "template",
+        "llm",
+        "compress",
+        "variables",
+        "ai"
+      ],
+      "category": "AI & LLM",
+      "redirectFrom": []
+    },
+    {
+      "dir": "qr-code-generator",
+      "path": "/qrcode-generator",
+      "i18nKey": "qrcode-generator",
+      "name": "QR Code generator",
+      "description": "Generate and download a QR code for a URL (or just plain text), and customize the background and foreground colors.",
+      "keywords": [
+        "qr",
+        "code",
+        "generator",
+        "square",
+        "color",
+        "link",
+        "low",
+        "medium",
+        "quartile",
+        "high",
+        "transparent"
+      ],
+      "category": "Images and videos",
+      "redirectFrom": []
+    },
+    {
+      "dir": "random-port-generator",
+      "path": "/random-port-generator",
+      "i18nKey": "random-port-generator",
+      "name": "Random port generator",
+      "description": "Generate random port numbers outside of the range of \"known\" ports (0-1023).",
+      "keywords": [
+        "system",
+        "port",
+        "lan",
+        "generator",
+        "random",
+        "development",
+        "computer"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "regex-memo",
+      "path": "/regex-memo",
+      "i18nKey": "regex-memo",
+      "name": "Regex cheatsheet",
+      "description": "JavaScript regular expression cheatsheet.",
+      "keywords": [
+        "regex",
+        "regular",
+        "expression",
+        "javascript",
+        "memo",
+        "cheatsheet"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "regex-tester",
+      "path": "/regex-tester",
+      "i18nKey": "regex-tester",
+      "name": "Regex Tester",
+      "description": "Test your regular expressions with sample text.",
+      "keywords": [
+        "regex",
+        "tester",
+        "sample",
+        "expression"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "roman-numeral-converter",
+      "path": "/roman-numeral-converter",
+      "i18nKey": "roman-numeral-converter",
+      "name": "Roman numeral converter",
+      "description": "Convert Roman numerals to numbers and convert numbers to Roman numerals.",
+      "keywords": [
+        "roman",
+        "arabic",
+        "converter",
+        "X",
+        "I",
+        "V",
+        "L",
+        "C",
+        "D",
+        "M"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "rsa-key-pair-generator",
+      "path": "/rsa-key-pair-generator",
+      "i18nKey": "rsa-key-pair-generator",
+      "name": "RSA key pair generator",
+      "description": "Generate a new random RSA private and public PEM certificate key pair.",
+      "keywords": [
+        "rsa",
+        "key",
+        "pair",
+        "generator",
+        "public",
+        "private",
+        "secret",
+        "ssh",
+        "pem"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "safelink-decoder",
+      "path": "/safelink-decoder",
+      "i18nKey": "safelink-decoder",
+      "name": "Outlook Safelink decoder",
+      "description": "Decode Outlook SafeLink links.",
+      "keywords": [
+        "outlook",
+        "safelink",
+        "decoder"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "slugify-string",
+      "path": "/slugify-string",
+      "i18nKey": "slugify-string",
+      "name": "Slugify string",
+      "description": "Make a string safe for URLs, filenames, and IDs.",
+      "keywords": [
+        "slugify",
+        "string",
+        "escape",
+        "emoji",
+        "special",
+        "character",
+        "space",
+        "trim"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "sql-prettify",
+      "path": "/sql-prettify",
+      "i18nKey": "sql-prettify",
+      "name": "SQL prettify and format",
+      "description": "Format and prettify your SQL queries online (it supports various SQL dialects).",
+      "keywords": [
+        "sql",
+        "prettify",
+        "beautify",
+        "GCP BigQuery",
+        "IBM DB2",
+        "Apache Hive",
+        "MariaDB",
+        "MySQL",
+        "Couchbase N1QL",
+        "Oracle PL/SQL",
+        "PostgreSQL",
+        "Amazon Redshift",
+        "Spark",
+        "SQL Server Transact-SQL"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "sse-stream-parser",
+      "path": "/sse-stream-parser",
+      "i18nKey": "sse-stream-parser",
+      "name": "SSE Stream Parser",
+      "description": "Reconstruct assistant text, tool calls, and event timelines from raw Server-Sent Events logs.",
+      "keywords": [
+        "sse",
+        "stream",
+        "openai",
+        "anthropic",
+        "parser",
+        "llm",
+        "server-sent events"
+      ],
+      "category": "AI & LLM",
+      "redirectFrom": []
+    },
+    {
+      "dir": "string-obfuscator",
+      "path": "/string-obfuscator",
+      "i18nKey": "string-obfuscator",
+      "name": "String obfuscator",
+      "description": "Obfuscate a string (like a secret, an IBAN, or a token) to make it shareable and identifiable without revealing its content.",
+      "keywords": [
+        "string",
+        "obfuscator",
+        "secret",
+        "token",
+        "hide",
+        "obscure",
+        "mask",
+        "masking"
+      ],
+      "category": "Text",
+      "redirectFrom": []
+    },
+    {
+      "dir": "svg-optimizer-converter",
+      "path": "/svg-optimizer-converter",
+      "i18nKey": "svg-optimizer-converter",
+      "name": "SVG Optimizer",
+      "description": "Optimize SVG markup and convert it to React JSX or a data URI in the browser.",
+      "keywords": [
+        "svg",
+        "optimize",
+        "jsx",
+        "tsx",
+        "data",
+        "uri",
+        "react",
+        "minify"
+      ],
+      "category": "Images and videos",
+      "redirectFrom": []
+    },
+    {
+      "dir": "svg-placeholder-generator",
+      "path": "/svg-placeholder-generator",
+      "i18nKey": "svg-placeholder-generator",
+      "name": "SVG placeholder generator",
+      "description": "Generate SVG images to use as a placeholder in your applications.",
+      "keywords": [
+        "svg",
+        "placeholder",
+        "generator",
+        "image",
+        "size",
+        "mockup"
+      ],
+      "category": "Images and videos",
+      "redirectFrom": []
+    },
+    {
+      "dir": "temperature-converter",
+      "path": "/temperature-converter",
+      "i18nKey": "temperature-converter",
+      "name": "Temperature converter",
+      "description": "Convert temperatures among Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur, and Rømer.",
+      "keywords": [
+        "temperature",
+        "converter",
+        "degree",
+        "Kelvin",
+        "Celsius",
+        "Fahrenheit",
+        "Rankine",
+        "Delisle",
+        "Newton",
+        "Réaumur",
+        "Rømer"
+      ],
+      "category": "Measurement",
+      "redirectFrom": []
+    },
+    {
+      "dir": "text-diff",
+      "path": "/text-diff",
+      "i18nKey": "text-diff",
+      "name": "Text diff",
+      "description": "Compare two texts and see the differences between them.",
+      "keywords": [
+        "text",
+        "diff",
+        "compare",
+        "string",
+        "text diff",
+        "code"
+      ],
+      "category": "Text",
+      "redirectFrom": []
+    },
+    {
+      "dir": "text-statistics",
+      "path": "/text-statistics",
+      "i18nKey": "text-statistics",
+      "name": "Text statistics",
+      "description": "Get information about a text, including the number of characters, the number of words, and its size in bytes.",
+      "keywords": [
+        "text",
+        "statistics",
+        "length",
+        "characters",
+        "count",
+        "size",
+        "bytes"
+      ],
+      "category": "Text",
+      "redirectFrom": [
+        "/text-stats"
+      ]
+    },
+    {
+      "dir": "text-to-binary",
+      "path": "/text-to-binary",
+      "i18nKey": "text-to-binary",
+      "name": "Text to ASCII binary",
+      "description": "Convert text to its ASCII binary representation and vice versa.",
+      "keywords": [
+        "text",
+        "to",
+        "binary",
+        "converter",
+        "encode",
+        "decode",
+        "ascii"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "text-to-nato-alphabet",
+      "path": "/text-to-nato-alphabet",
+      "i18nKey": "text-to-nato-alphabet",
+      "name": "Text to NATO alphabet",
+      "description": "Transform text into the NATO phonetic alphabet for oral transmission.",
+      "keywords": [
+        "string",
+        "nato",
+        "alphabet",
+        "phonetic",
+        "oral",
+        "transmission"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "text-to-unicode",
+      "path": "/text-to-unicode",
+      "i18nKey": "text-to-unicode",
+      "name": "Text to Unicode",
+      "description": "Parse and convert text to Unicode and vice versa.",
+      "keywords": [
+        "text",
+        "to",
+        "unicode"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "token-generator",
+      "path": "/token-generator",
+      "i18nKey": "token-generator",
+      "name": "Token generator",
+      "description": "Generate a random string with the characters you want, including uppercase or lowercase letters, numbers, and symbols.",
+      "keywords": [
+        "token",
+        "random",
+        "string",
+        "alphanumeric",
+        "symbols",
+        "number",
+        "letters",
+        "lowercase",
+        "uppercase",
+        "password"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "toml-to-json",
+      "path": "/toml-to-json",
+      "i18nKey": "toml-to-json",
+      "name": "TOML to JSON",
+      "description": "Parse and convert TOML to JSON.",
+      "keywords": [
+        "toml",
+        "json",
+        "convert",
+        "online",
+        "transform",
+        "parser"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "toml-to-yaml",
+      "path": "/toml-to-yaml",
+      "i18nKey": "toml-to-yaml",
+      "name": "TOML to YAML",
+      "description": "Parse and convert TOML to YAML.",
+      "keywords": [
+        "toml",
+        "yaml",
+        "convert",
+        "online",
+        "transform",
+        "parse"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "ulid-generator",
+      "path": "/ulid-generator",
+      "i18nKey": "ulid-generator",
+      "name": "ULID generator",
+      "description": "Generate a random Universally Unique Lexicographically Sortable Identifier (ULID).",
+      "keywords": [
+        "ulid",
+        "generator",
+        "random",
+        "id",
+        "alphanumeric",
+        "identity",
+        "token",
+        "string",
+        "identifier",
+        "unique"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "url-encoder",
+      "path": "/url-encoder",
+      "i18nKey": "url-encoder",
+      "name": "Encode/decode URL-formatted strings",
+      "description": "Encode text to URL-encoded format (also known as \"percent-encoded\"), or decode from it.",
+      "keywords": [
+        "url",
+        "encode",
+        "decode",
+        "percent",
+        "%20",
+        "format"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "url-parser",
+      "path": "/url-parser",
+      "i18nKey": "url-parser",
+      "name": "URL parser",
+      "description": "Parse a URL into its separate constituent parts (protocol, origin, params, port, username-password, ...).",
+      "keywords": [
+        "url",
+        "parser",
+        "protocol",
+        "origin",
+        "params",
+        "port",
+        "username",
+        "password",
+        "href"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "user-agent-parser",
+      "path": "/user-agent-parser",
+      "i18nKey": "user-agent-parser",
+      "name": "User-agent parser",
+      "description": "Detect and parse Browser, Engine, OS, CPU, and Device type/model from a user-agent string.",
+      "keywords": [
+        "user",
+        "agent",
+        "parser",
+        "browser",
+        "engine",
+        "os",
+        "cpu",
+        "device",
+        "user-agent",
+        "client"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "utm-link-builder",
+      "path": "/utm-link-builder",
+      "i18nKey": "utm-link-builder",
+      "name": "UTM Link Builder",
+      "description": "Build single or bulk campaign URLs with UTM parameters, presets, and CSV export.",
+      "keywords": [
+        "utm",
+        "campaign",
+        "url",
+        "tracking",
+        "marketing",
+        "bulk",
+        "query"
+      ],
+      "category": "Web",
+      "redirectFrom": []
+    },
+    {
+      "dir": "uuid-generator",
+      "path": "/uuid-generator",
+      "i18nKey": "uuid-generator",
+      "name": "UUID generator",
+      "description": "A Universally Unique Identifier (UUID) is a 128-bit number used to identify information in computer systems. The number of possible UUIDs is 16^32, which is 2^128 or about 3.4x10^38 (which is a lot!).",
+      "keywords": [
+        "uuid",
+        "v4",
+        "random",
+        "id",
+        "alphanumeric",
+        "identity",
+        "token",
+        "string",
+        "identifier",
+        "unique",
+        "v1",
+        "v3",
+        "v5",
+        "nil"
+      ],
+      "category": "Crypto",
+      "redirectFrom": []
+    },
+    {
+      "dir": "wifi-qr-code-generator",
+      "path": "/wifi-qrcode-generator",
+      "i18nKey": "wifi-qrcode-generator",
+      "name": "WiFi QR Code generator",
+      "description": "Generate and download QR codes for quick connections to WiFi networks.",
+      "keywords": [
+        "qr",
+        "code",
+        "generator",
+        "square",
+        "color",
+        "link",
+        "low",
+        "medium",
+        "quartile",
+        "high",
+        "transparent",
+        "wifi"
+      ],
+      "category": "Images and videos",
+      "redirectFrom": []
+    },
+    {
+      "dir": "xml-formatter",
+      "path": "/xml-formatter",
+      "i18nKey": "xml-formatter",
+      "name": "XML formatter",
+      "description": "Prettify your XML string into a friendly, human-readable format.",
+      "keywords": [
+        "xml",
+        "prettify",
+        "format"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "xml-to-json",
+      "path": "/xml-to-json",
+      "i18nKey": "xml-to-json",
+      "name": "XML to JSON",
+      "description": "Convert XML to JSON.",
+      "keywords": [
+        "xml",
+        "json"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "yaml-viewer",
+      "path": "/yaml-prettify",
+      "i18nKey": "yaml-prettify",
+      "name": "YAML prettify and format",
+      "description": "Prettify your YAML string into a friendly, human-readable format.",
+      "keywords": [
+        "yaml",
+        "viewer",
+        "prettify",
+        "format"
+      ],
+      "category": "Development",
+      "redirectFrom": []
+    },
+    {
+      "dir": "yaml-to-json-converter",
+      "path": "/yaml-to-json-converter",
+      "i18nKey": "yaml-to-json-converter",
+      "name": "YAML to JSON converter",
+      "description": "Simply convert YAML to JSON with this online live converter.",
+      "keywords": [
+        "yaml",
+        "to",
+        "json"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    },
+    {
+      "dir": "yaml-to-toml",
+      "path": "/yaml-to-toml",
+      "i18nKey": "yaml-to-toml",
+      "name": "YAML to TOML",
+      "description": "Parse and convert YAML to TOML.",
+      "keywords": [
+        "yaml",
+        "to",
+        "toml",
+        "convert",
+        "transform"
+      ],
+      "category": "Converter",
+      "redirectFrom": []
+    }
+  ]
+}

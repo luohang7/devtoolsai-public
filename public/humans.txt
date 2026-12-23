@@ -1,0 +1,9 @@
+/* SITE */
+Name: DevToolsAI
+URL: https://devtoolsai.dev
+Contact: hello@devtoolsai.dev
+
+/* UPSTREAM */
+IT Tools by Corentin Thomasset and contributors
+https://github.com/CorentinTh/it-tools
+License: GPL-3.0

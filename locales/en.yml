@@ -1,0 +1,1700 @@
+"404":
+  notFound: 404 Not Found
+  sorry: Sorry, this page does not seem to exist
+  maybe: Maybe the cache is doing tricky things, try force-refreshing?
+  backHome: Back home
+home:
+  categories:
+    newestTools: Newest tools
+    favoriteTools: Your favorite tools
+    allTools: All the tools
+    aiTools: AI & LLM Tools
+    topTools: Top Developer Tools
+    coreTools: Core Tools
+    moreUtilities: More Utilities
+    hideMoreUtilities: Hide more utilities
+    favoritesDndToolTip: Drag and drop to reorder favorites
+  toggleMenu: Toggle menu
+  home: Home
+  uiLib: UI Lib
+  tagline: Fast, Private Developer & AI Utility Tools
+  hero: Fast, Private Developer & AI Utility Tools. Format, convert, generate, and inspect data privately in your browser.
+  seoDescription: "{name} is a free collection of private, browser-based developer and AI utility tools. Format JSON, decode JWTs, test regex, convert timestamps, and more."
+  nav:
+    about: About
+    aboutLabel: About
+    contact: Contact
+    darkMode: Dark mode
+    lightMode: Light mode
+    mode: Toggle dark/light mode
+    switchLanguage: Switch language
+favoriteButton:
+  remove: Remove from favorites
+  add: Add to favorites
+toolCard:
+  new: New
+search:
+  label: Search
+  placeholder: Type to search a tool or a command...
+  toolsCategory: Tools
+  actionsCategory: Actions
+  pagesCategory: Pages
+  randomTool: Random tool
+  randomToolDescription: Get a random tool from the list.
+  toggleDarkMode: Toggle dark mode
+  toggleDarkModeDescription: Toggle dark mode on or off.
+  aboutDescription: Learn more about {name}.
+  privacyDescription: Read how this site handles data, analytics, and ads.
+  termsDescription: Read the terms of use.
+  contactDescription: Email {email}.
+footer:
+  navLabel: Footer
+  about: About
+  privacy: Privacy Policy
+  terms: Terms
+  contact: Contact
+  copy: © {year} {name}. Open source under the
+  licenseSuffix: license. Based on
+  attribution: by Corentin Thomasset and contributors.
+seo:
+  faqHeading: Frequently asked questions
+  relatedHeading: Related tools
+legal:
+  aboutTitle: About
+  aboutDescription: "{name} is a free collection of private, browser-based developer and AI utility tools. Learn about the project, license, and open-source attribution."
+  privacyTitle: Privacy Policy
+  privacyDescription: Read how {name} handles tool input, analytics, cookies, advertising, and contact data.
+  termsTitle: Terms of Use
+  termsDescription: Read the terms of use for {name}, including acceptable use, disclaimers, and open-source licensing.
+  contactTitle: Contact
+  contactDescription: Contact {name} at {email} for support, corrections, privacy requests, or partnership questions.
+tools:
+  categories:
+    favorite-tools: Your favorite tools
+    ai & llm: AI & LLM
+    crypto: Crypto
+    converter: Converter
+    web: Web
+    images and videos: Images & Videos
+    development: Development
+    network: Network
+    math: Math
+    measurement: Measurement
+    text: Text
+    data: Data
+    more utilities: More Utilities
+  password-strength-analyser:
+    title: Password strength analyzer
+    description: Discover the strength of your password with this client-side-only password strength analyzer and crack time estimation tool.
+    passwordLength: "Password length:"
+    entropy: "Entropy:"
+    charsetLength: "Character set size:"
+    score: "Score:"
+    placeholder: Enter a password...
+    crackDuration: Duration to crack this password with brute force
+    note: "Note:"
+    noteBody: The computed strength is based on the time it would take to crack the password using a brute force approach, it does not take into account the possibility of a dictionary attack.
+  chronometer:
+    title: Chronometer
+    description: Measure elapsed time with a simple, accurate browser stopwatch.
+    start: Start
+    stop: Stop
+    reset: Reset
+  token-generator:
+    title: Token generator
+    description: Generate a random string with the characters you want, including uppercase or lowercase letters, numbers, and symbols.
+    uppercase: Uppercase (ABC...)
+    lowercase: Lowercase (abc...)
+    numbers: Numbers (123...)
+    symbols: Symbols (!-;...)
+    length: Length
+    tokenPlaceholder: The token...
+    copied: Token copied to the clipboard
+    button:
+      copy: Copy
+      refresh: Refresh
+  percentage-calculator:
+    title: Percentage calculator
+    description: Easily calculate percentages from one value to another, or from a percentage to a value.
+    whatIs: What is
+    percentOf: "% of"
+    result: Result
+    xIsWhatPercentOfY: X is what percent of Y
+    isWhatPercentOf: is what percent of
+    percentageIncreaseDecrease: What is the percentage increase/decrease
+    from: From
+    to: To
+  svg-placeholder-generator:
+    title: SVG placeholder generator
+    description: Generate SVG images to use as a placeholder in your applications.
+    width: Width (in px)
+    widthPlaceholder: SVG width...
+    background: Background
+    height: Height (in px)
+    heightPlaceholder: SVG height...
+    textColor: Text color
+    fontSize: Font size
+    fontSizePlaceholder: Font size...
+    customText: Custom text
+    defaultIs: Default is {size}
+    useExactSize: Use exact size
+    svgHtmlElement: SVG HTML element
+    svgInBase64: SVG in Base64
+    copySvg: Copy svg
+    copyBase64: Copy base64
+    downloadSvg: Download svg
+    imageAlt: Image
+  json-to-csv:
+    title: JSON to CSV
+    description: Convert JSON to CSV with automatic header detection.
+    inputLabel: Your raw JSON
+    inputPlaceholder: Paste your raw JSON here...
+    outputLabel: CSV version of your JSON
+    invalidJson: Provided JSON is not valid.
+  camera-recorder:
+    title: Camera recorder
+    description: Take a picture or record a video from your webcam or camera.
+    audio: "Audio:"
+    grantPermission: Grant permission
+    needPermission: You need to grant permission to use your camera and microphone
+    notSupported: Your browser does not support recording video from camera
+    pause: Pause
+    permissionBlocked: Your browser has blocked permission request or does not support it. You need to grant permission manually in your browser settings (usually the lock icon in the address bar).
+    recordingNotSupported: Video recording is not supported in your browser
+    resume: Resume
+    screenshot: Screenshot
+    screenshotAlt: screenshot
+    selectCamera: Select camera
+    selectMicrophone: Select microphone
+    startRecording: Start recording
+    startWebcam: Start webcam
+    stop: Stop
+    takeScreenshot: Take screenshot
+    video: "Video:"
+    videoLabel: Video
+  keycode-info:
+    title: Keycode info
+    description: Find the JavaScript keycode, code, location, and modifiers of any pressed key.
+    key: "Key :"
+    keyPlaceholder: Key name...
+    keycode: "Keycode :"
+    keycodePlaceholder: Keycode...
+    code: "Code :"
+    codePlaceholder: Code...
+    location: "Location :"
+    modifiers: "Modifiers :"
+    none: None
+    pressKey: Press the key on your keyboard you want to get info about this key
+  emoji-picker:
+    title: Emoji picker
+    description: Copy and paste emojis easily and get the Unicode and code point values of each emoji.
+    searchPlaceholder: Search emojis (e.g. 'smile')...
+    noResults: No results
+    searchResult: Search result
+    emojiCopied: Emoji {emoji} copied to the clipboard
+    codePointsCopied: Code points '{codePoints}' copied to the clipboard
+    unicodeCopied: Unicode '{unicode}' copied to the clipboard
+  color-converter:
+    title: Color converter
+    description: Convert colors between different formats (hex, rgb, hsl, and CSS name).
+    unknown: unknown
+    colorPicker: color picker
+    hex: hex
+    rgb: rgb
+    hsl: hsl
+    hwb: hwb
+    lch: lch
+    cmyk: cmyk
+    name: name
+    hexPlaceholder: "e.g. #ff0000"
+    rgbPlaceholder: e.g. rgb(255, 0, 0)
+    hslPlaceholder: e.g. hsl(0, 100%, 50%)
+    hwbPlaceholder: e.g. hwb(0, 0%, 0%)
+    lchPlaceholder: e.g. lch(53.24, 104.55, 40.85)
+    cmykPlaceholder: e.g. cmyk(0, 100%, 100%, 0)
+    namePlaceholder: e.g. red
+  bcrypt:
+    title: Bcrypt
+    description: Hash and compare text strings using bcrypt. Bcrypt is a password-hashing function based on the Blowfish cipher.
+    copiedHash: Hashed string copied to the clipboard
+    hash: Hash
+    inputPlaceholder: Your string to bcrypt...
+    yourString: "Your string: "
+    saltCount: "Salt count: "
+    saltPlaceholder: Salt rounds...
+    copyHash: Copy hash
+    compareTitle: Compare string with hash
+    compareStringPlaceholder: Your string to compare...
+    yourHash: "Your hash: "
+    compareHashPlaceholder: Your hash to compare...
+    doTheyMatch: "Do they match ? "
+  crontab-generator:
+    title: Crontab generator
+    description: Validate and generate crontab and get the human-readable description of the cron schedule.
+    anyValue: Any value
+    everyMinute: Every minute
+    rangeOfValues: Range of values
+    minutes1Through10: Minutes 1 through 10
+    listOfValues: List of values
+    atMinutes1And10: At minutes 1 and 10
+    stepValues: Step values
+    every10Minutes: Every 10 minutes
+    yearlyMeaning: Once every year at midnight of 1 January
+    sameAsYearly: Same as {'@'}yearly
+    monthlyMeaning: Once a month at midnight on the first day
+    weeklyMeaning: Once a week at midnight on Sunday morning
+    dailyMeaning: Once a day at midnight
+    sameAsDaily: Same as {'@'}daily
+    hourlyMeaning: Once an hour at the beginning of the hour
+    rebootMeaning: Run at startup
+    symbol: Symbol
+    meaning: Meaning
+    example: Example
+    equivalent: Equivalent
+    symbolLabel: "Symbol:"
+    meaningLabel: "Meaning:"
+    exampleLabel: "Example:"
+    equivalentLabel: "Equivalent:"
+    invalidCron: This cron is invalid
+    verbose: Verbose
+    use24HourTimeFormat: Use 24 hour time format
+    daysStartAt0: Days start at 0
+    diagram: |-
+      ┌──────────── [optional] seconds (0 - 59)
+      {'|'} ┌────────── minute (0 - 59)
+      {'|'} {'|'} ┌──────── hour (0 - 23)
+      {'|'} {'|'} {'|'} ┌────── day of month (1 - 31)
+      {'|'} {'|'} {'|'} {'|'} ┌──── month (1 - 12) OR jan,feb,mar,apr ...
+      {'|'} {'|'} {'|'} {'|'} {'|'} ┌── day of week (0 - 6, sunday=0) OR sun,mon ...
+      {'|'} {'|'} {'|'} {'|'} {'|'} {'|'}
+      * * * * * * command
+  http-status-codes:
+    title: HTTP status codes
+    description: The list of all HTTP status codes, their names, and their meaning.
+    searchResults: Search results
+    searchPlaceholder: Search http status...
+    forType: For {type}.
+    informationalResponse: 1xx informational response
+    success: 2xx success
+    redirection: 3xx redirection
+    clientError: 4xx client error
+    serverError: 5xx server error
+  sql-prettify:
+    title: SQL prettify and format
+    description: Format and prettify your SQL queries online (it supports various SQL dialects).
+    dialect: Dialect
+    dialectBigquery: GCP BigQuery
+    dialectDb2: IBM DB2
+    dialectHive: Apache Hive
+    dialectMariadb: MariaDB
+    dialectMysql: MySQL
+    dialectN1ql: Couchbase N1QL
+    dialectPlsql: Oracle PL/SQL
+    dialectPostgresql: PostgreSQL
+    dialectRedshift: Amazon Redshift
+    dialectSpark: Spark
+    dialectSql: Standard SQL
+    dialectSqlite: sqlite
+    dialectTsql: SQL Server Transact-SQL
+    keywordCase: Keyword case
+    keywordUpper: UPPERCASE
+    keywordLower: lowercase
+    keywordPreserve: Preserve
+    indentStyle: Indent style
+    indentStandard: Standard
+    indentTabularLeft: Tabular left
+    indentTabularRight: Tabular right
+    yourSqlQuery: Your SQL query
+    sqlPlaceholder: Put your SQL query here...
+    prettifiedQuery: Prettify version of your query
+  benchmark-builder:
+    title: Benchmark builder
+    description: Easily compare execution time of tasks with this very simple online benchmark builder.
+    addAMeasure: Add a measure
+    addSuite: Add suite
+    copyAsBulletList: Copy as bullet list
+    copyAsMarkdownTable: Copy as markdown table
+    deleteSuite: Delete suite
+    deleteThisValue: Delete this value
+    mean: Mean
+    measurePlaceholder: Set your measure...
+    position: Position
+    resetSuites: Reset suites
+    samples: Samples
+    suite: Suite
+    suiteName: Suite name
+    suiteNamePlaceholder: Suite name...
+    suiteValues: Suite values
+    unit: Unit
+    unitPlaceholder: "Unit (eg: ms)"
+    variance: Variance
+  git-memo:
+    title: Git cheatsheet
+    description: Git is a decentralized version management software. With this cheatsheet, you will have quick access to the most common git commands.
+  slugify-string:
+    title: Slugify string
+    description: Make a string safe for URLs, filenames, and IDs.
+    copied: Slug copied to clipboard
+    copySlug: Copy slug
+    inputPlaceholder: "Put your string here (ex: My file path)"
+    inputLabel: Your string to slugify
+    outputPlaceholder: "You slug will be generated here (ex: my-file-path)"
+    outputLabel: Your slug
+  encryption:
+    title: Encrypt / decrypt text
+    description: Encrypt clear text and decrypt ciphertext using crypto algorithms like AES, TripleDES, Rabbit or RC4.
+    unableToDecrypt: Unable to decrypt your text
+    encrypt: Encrypt
+    yourText: "Your text:"
+    cypherPlaceholder: The string to cypher
+    secretKey: "Your secret key:"
+    algorithm: "Encryption algorithm:"
+    encryptedText: "Your text encrypted:"
+    outputPlaceholder: Your string hash
+    decrypt: Decrypt
+    encryptedInput: "Your encrypted text:"
+    decryptErrorTitle: Error while decrypting
+    decryptedText: "Your decrypted text:"
+  random-port-generator:
+    title: Random port generator
+    description: Generate random port numbers outside of the range of "known" ports (0-1023).
+    copied: Port copied to the clipboard
+  yaml-prettify:
+    title: YAML prettify and format
+    description: Prettify your YAML string into a friendly, human-readable format.
+    sortKeys: "Sort keys :"
+    indentSize: "Indent size :"
+    inputLabel: Your raw YAML
+    inputPlaceholder: Paste your raw YAML here...
+    outputLabel: Prettified version of your YAML
+    invalidYaml: Provided YAML is not valid.
+  eta-calculator:
+    title: ETA calculator
+    description: An ETA (Estimated Time of Arrival) calculator to determine the approximate end time of a task, for example, the end time and duration of a file download.
+    example: With a concrete example, if you wash 5 plates in 3 minutes and you have 500 plates to wash, it will take you 5 hours to wash them all.
+    amountToConsume: Amount of element to consume
+    consumptionStartedAt: The consumption started at
+    amountConsumedByTimeSpan: Amount of unit consumed by time span
+    in: in
+    milliseconds: milliseconds
+    seconds: seconds
+    minutes: minutes
+    hours: hours
+    days: days
+    totalDuration: Total duration
+    itWillEnd: It will end
+  roman-numeral-converter:
+    title: Roman numeral converter
+    description: Convert Roman numerals to numbers and convert numbers to Roman numerals.
+    invalidRoman: The input you entered is not a valid roman number
+    copiedRoman: Roman number copied to the clipboard
+    copiedArabic: Arabic number copied to the clipboard
+    arabicToRoman: Arabic to roman
+    romanToArabic: Roman to arabic
+    numberRange: We can only convert numbers between {min} and {max}
+  hmac-generator:
+    title: HMAC generator
+    description: Computes a hash-based message authentication code (HMAC) using a secret key and your favorite hashing function.
+    binary: Binary (base 2)
+    hexadecimal: Hexadecimal (base 16)
+    base64: Base64 (base 64)
+    base64url: Base64-url (base 64 with url safe chars)
+    plainTextPlaceholder: Plain text to compute the hash...
+    plainText: Plain text to compute the hash
+    secretPlaceholder: Enter the secret key...
+    secretKey: Secret key
+    hashingFunction: Hashing function
+    hashingFunctionPlaceholder: Select an hashing function...
+    outputEncoding: Output encoding
+    outputEncodingPlaceholder: Select the result encoding...
+    hmacPlaceholder: The result of the HMAC...
+    hmacLabel: HMAC of your text
+    copyHmac: Copy HMAC
+  bip39-generator:
+    title: BIP39 passphrase generator
+    description: Generate a BIP39 passphrase from an existing or random mnemonic, or get the mnemonic from the passphrase.
+    english: English
+    chineseSimplified: Chinese simplified
+    chineseTraditional: Chinese traditional
+    czech: Czech
+    french: French
+    italian: Italian
+    japanese: Japanese
+    korean: Korean
+    portuguese: Portuguese
+    spanish: Spanish
+    invalidEntropyLength: Entropy length should be >= 16, <= 32 and be a multiple of 4
+    invalidEntropyHex: Entropy should be an hexadecimal string
+    invalidMnemonic: Invalid mnemonic
+    copiedEntropy: Entropy copied to the clipboard
+    copiedPassphrase: Passphrase copied to the clipboard
+    language: "Language:"
+    entropy: "Entropy (seed):"
+    entropyPlaceholder: Your string...
+    passphrase: "Passphrase (mnemonic):"
+    passphrasePlaceholder: Your mnemonic...
+  base64-file-converter:
+    title: Base64 file converter
+    description: Convert a string, file, or image into its base64 representation.
+    invalidBase64: Invalid base 64 string
+    copiedBase64: Base64 string copied to the clipboard
+    base64ToFile: Base64 to file
+    fileName: File Name
+    fileNamePlaceholder: Download filename
+    extension: Extension
+    extensionPlaceholder: Extension
+    base64Placeholder: Put your base64 file string here...
+    previewImage: Preview image
+    downloadFile: Download file
+    fileToBase64: File to base64
+    uploadTitle: Drag and drop a file here, or click to select a file
+    fileBase64Placeholder: File in base64 will be here
+  list-converter:
+    title: List converter
+    description: This tool can process column-based data and apply various changes (transpose, add prefix and suffix, reverse list, sort list, lowercase values, truncate values) to each row.
+    sortAscending: Sort ascending
+    sortDescending: Sort descending
+    trimItems: Trim list items
+    removeDuplicates: Remove duplicates
+    convertToLowercase: Convert to lowercase
+    keepLineBreaks: Keep line breaks
+    sortList: Sort list
+    sortPlaceholder: Sort alphabetically
+    separator: Separator
+    wrapItem: Wrap item
+    itemPrefix: Item prefix
+    itemSuffix: Item suffix
+    wrapList: Wrap list
+    listPrefix: List prefix
+    listSuffix: List suffix
+    inputLabel: Your input data
+    inputPlaceholder: Paste your input data here...
+    outputLabel: Your transformed data
+  base64-string-converter:
+    title: Base64 string encoder/decoder
+    description: Simply encode and decode strings into their base64 representation.
+    copiedBase64: Base64 string copied to the clipboard
+    copiedString: String copied to the clipboard
+    invalidBase64: Invalid base64 string
+    stringToBase64: String to base64
+    encodeUrlSafe: Encode URL safe
+    stringPlaceholder: Put your string here...
+    stringToEncode: String to encode
+    base64OfString: Base64 of string
+    base64OutputPlaceholder: The base64 encoding of your string will be here
+    copyBase64: Copy base64
+    base64ToString: Base64 to string
+    decodeUrlSafe: Decode URL safe
+    base64Placeholder: Your base64 string...
+    base64ToDecode: Base64 string to decode
+    decodedString: Decoded string
+    decodedPlaceholder: The decoded string will be here
+    copyDecoded: Copy decoded string
+  toml-to-yaml:
+    title: TOML to YAML
+    description: Parse and convert TOML to YAML.
+    inputLabel: Your TOML
+    inputPlaceholder: Paste your TOML here...
+    outputLabel: YAML from your TOML
+    invalidToml: Provided TOML is not valid.
+  math-evaluator:
+    title: Math evaluator
+    description: A calculator for evaluating mathematical expressions. You can use functions like sqrt, cos, sin, abs, etc.
+    placeholder: "Your math expression (ex: 2*sqrt(6) )..."
+    result: Result
+  json-to-yaml-converter:
+    title: JSON to YAML converter
+    description: Simply convert JSON to YAML with this online live converter.
+    inputLabel: Your JSON
+    inputPlaceholder: Paste your JSON here...
+    outputLabel: YAML from your JSON
+    invalidJson: Provided JSON is not valid.
+  url-parser:
+    title: URL parser
+    description: Parse a URL into its separate constituent parts (protocol, origin, params, port, username-password, ...).
+    invalidUrl: Invalid url
+    protocol: Protocol
+    username: Username
+    password: Password
+    hostname: Hostname
+    port: Port
+    path: Path
+    params: Params
+    inputLabel: "Your url to parse:"
+    inputPlaceholder: Your url to parse...
+  iban-validator-and-parser:
+    title: IBAN validator and parser
+    description: Validate and parse IBAN numbers. Check if an IBAN is valid and get the country, BBAN, if it is a QR-IBAN and the IBAN friendly format.
+    isIbanValid: Is IBAN valid ?
+    ibanErrors: IBAN errors
+    isQrIban: Is IBAN a QR-IBAN ?
+    countryCode: Country code
+    bban: BBAN
+    ibanFriendlyFormat: IBAN friendly format
+    placeholder: Enter an IBAN to check for validity...
+    validExamples: Valid IBAN examples
+    noIbanProvided: No IBAN provided
+    noIbanCountry: No IBAN country
+    wrongBbanLength: Wrong BBAN length
+    wrongBbanFormat: Wrong BBAN format
+    checksumNotNumber: Checksum is not a number
+    wrongIbanChecksum: Wrong IBAN checksum
+    wrongAccountBankBranchChecksum: Wrong account bank branch checksum
+    qrIbanNotAllowed: QR-IBAN not allowed
+  user-agent-parser:
+    title: User-agent parser
+    description: Detect and parse Browser, Engine, OS, CPU, and Device type/model from a user-agent string.
+    browser: Browser
+    engine: Engine
+    os: OS
+    device: Device
+    cpu: CPU
+    name: Name
+    version: Version
+    model: Model
+    type: Type
+    vendor: Vendor
+    architecture: Architecture
+    noBrowserName: No browser name available
+    noBrowserVersion: No browser version available
+    noEngineName: No engine name available
+    noEngineVersion: No engine version available
+    noOsName: No OS name available
+    noOsVersion: No OS version available
+    noDeviceModel: No device model available
+    noDeviceType: No device type available
+    noDeviceVendor: No device vendor available
+    noCpuArchitecture: No CPU architecture available
+    inputLabel: User agent string
+    inputPlaceholder: Put your user-agent here...
+  numeronym-generator:
+    title: Numeronym generator
+    description: A numeronym is a word where a number is used to form an abbreviation. For example, "i18n" is a numeronym of "internationalization" where 18 stands for the number of letters between the first i and the last n in the word.
+    wordPlaceholder: Enter a word, e.g. 'internationalization'
+    numeronymPlaceholder: Your numeronym will be here, e.g. 'i18n'
+  case-converter:
+    title: Case converter
+    description: Transform the case of a string and choose between different formats.
+    lowercase: "Lowercase:"
+    uppercase: "Uppercase:"
+    camelcase: "Camelcase:"
+    capitalcase: "Capitalcase:"
+    constantcase: "Constantcase:"
+    dotcase: "Dotcase:"
+    headercase: "Headercase:"
+    nocase: "Nocase:"
+    paramcase: "Paramcase:"
+    pascalcase: "Pascalcase:"
+    pathcase: "Pathcase:"
+    sentencecase: "Sentencecase:"
+    snakecase: "Snakecase:"
+    mockingcase: "Mockingcase:"
+    inputLabel: "Your string:"
+    inputPlaceholder: Your string...
+  html-entities:
+    title: Escape HTML entities
+    description: Escape or unescape HTML entities (replace characters like <, >, &, " and ' with their HTML version).
+    escapeTitle: Escape html entities
+    yourString: "Your string :"
+    escapePlaceholder: The string to escape
+    escapedLabel: "Your string escaped :"
+    escapedPlaceholder: Your string escaped
+    unescapeTitle: Unescape html entities
+    escapedString: "Your escaped string :"
+    unescapePlaceholder: The string to unescape
+    unescapedLabel: "Your string unescaped :"
+    unescapedPlaceholder: Your string unescaped
+  json-prettify:
+    title: JSON prettify and format
+    description: Prettify your JSON string into a friendly, human-readable format.
+    sortKeys: "Sort keys :"
+    indentSize: "Indent size :"
+    inputLabel: Your raw JSON
+    inputPlaceholder: Paste your raw JSON here...
+    outputLabel: Prettified version of your JSON
+    invalidJson: Provided JSON is not valid.
+  docker-run-to-docker-compose-converter:
+    title: Docker run to Docker compose converter
+    description: Transforms "docker run" commands into docker-compose files!
+    commandLabel: "Your docker run command:"
+    commandPlaceholder: Your docker run command to convert...
+    download: Download docker-compose.yml
+    errorsOccurred: The following errors occured
+    notTranslatable: This options are not translatable to docker-compose
+    notImplemented: This options are not yet implemented and therefore haven't been translated to docker-compose
+  mac-address-lookup:
+    title: MAC address lookup
+    description: Find the vendor and manufacturer of a device by its MAC address.
+    copied: Vendor info copied to the clipboard
+    copyVendorInfo: Copy vendor info
+    inputLabel: "MAC address:"
+    inputPlaceholder: Type a MAC address
+    invalidMacAddress: Invalid MAC address
+    unknownVendor: Unknown vendor for this address
+    vendorInfo: "Vendor info:"
+  mime-types:
+    title: MIME types
+    description: Convert MIME types to file extensions and vice versa.
+    mimeTypeToExtension: Mime type to extension
+    mimeTypeToExtensionHint: Know which file extensions are associated to a mime-type
+    selectMimeTypePlaceholder: "Select your mimetype here... (ex: application/pdf)"
+    extensionsOfFilesPrefix: Extensions of files with the
+    extensionsOfFilesSuffix: "mime-type:"
+    fileExtensionToMimeType: File extension to mime type
+    fileExtensionToMimeTypeHint: Know which mime type is associated to a file extension
+    mimeTypeAssociatedPrefix: Mime type associated to the extension
+    mimeTypeAssociatedSuffix: "file extension:"
+    mimeTypes: Mime types
+    extensions: Extensions
+  toml-to-json:
+    title: TOML to JSON
+    description: Parse and convert TOML to JSON.
+    inputLabel: Your TOML
+    inputPlaceholder: Paste your TOML here...
+    outputLabel: JSON from your TOML
+    invalidToml: Provided TOML is not valid.
+  lorem-ipsum-generator:
+    title: Lorem ipsum generator
+    description: Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a document or a typeface without relying on meaningful content.
+    copied: Lorem ipsum copied to the clipboard
+    paragraphs: Paragraphs
+    sentencesPerParagraph: Sentences per paragraph
+    wordsPerSentence: Words per sentence
+    startWithLoremIpsum: Start with lorem ipsum ?
+    asHtml: As html ?
+    placeholder: Your lorem ipsum...
+  qrcode-generator:
+    title: QR Code generator
+    description: Generate and download a QR code for a URL (or just plain text), and customize the background and foreground colors.
+    text: "Text:"
+    textPlaceholder: Your link or text...
+    foregroundColor: "Foreground color:"
+    backgroundColor: "Background color:"
+    errorResistance: "Error resistance:"
+    download: Download qr-code
+    low: Low
+    medium: Medium
+    quartile: Quartile
+    high: High
+  wifi-qrcode-generator:
+    title: WiFi QR Code generator
+    description: Generate and download QR codes for quick connections to WiFi networks.
+    encryptionMethod: Encryption method
+    noPassword: No password
+    ssid: "SSID:"
+    ssidPlaceholder: Your WiFi SSID...
+    hiddenSsid: Hidden SSID
+    password: "Password:"
+    passwordPlaceholder: Your WiFi Password...
+    eapMethod: EAP method
+    identity: "Identity:"
+    identityPlaceholder: Your EAP Identity...
+    anonymous: Anonymous?
+    eapPhase2Method: EAP Phase 2 method
+    foregroundColor: "Foreground color:"
+    backgroundColor: "Background color:"
+    download: Download qr-code
+  xml-formatter:
+    title: XML formatter
+    description: Prettify your XML string into a friendly, human-readable format.
+    collapseContent: "Collapse content:"
+    indentSize: "Indent size:"
+    inputLabel: Your XML
+    inputPlaceholder: Paste your XML here...
+    outputLabel: Formatted XML from your XML
+    invalidXml: Provided XML is not valid.
+  temperature-converter:
+    title: Temperature converter
+    description: Convert temperatures among Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur, and Rømer.
+    kelvin: Kelvin
+    celsius: Celsius
+    fahrenheit: Fahrenheit
+    rankine: Rankine
+    delisle: Delisle
+    newton: Newton
+    reaumur: Réaumur
+    romer: Rømer
+  chmod-calculator:
+    title: Chmod calculator
+    description: Compute your chmod permissions and commands with this online chmod calculator.
+    read: Read (4)
+    write: Write (2)
+    execute: Execute (1)
+    owner: Owner (u)
+    group: Group (g)
+    public: Public (o)
+  rsa-key-pair-generator:
+    title: RSA key pair generator
+    description: Generate a new random RSA private and public PEM certificate key pair.
+    invalidBits: Bits should be 256 <= bits <= 16384 and be a multiple of 8
+    bits: "Bits :"
+    refreshKeyPair: Refresh key-pair
+    publicKey: Public key
+    privateKey: Private key
+  html-wysiwyg-editor:
+    title: HTML WYSIWYG editor
+    description: Online, feature-rich WYSIWYG HTML editor which generates the source code of the content immediately.
+    bold: Bold
+    italic: Italic
+    strike: Strike
+    inlineCode: Inline code
+    heading1: Heading 1
+    heading2: Heading 2
+    heading3: Heading 3
+    heading4: Heading 4
+    bulletList: Bullet list
+    orderedList: Ordered list
+    codeBlock: Code block
+    blockquote: Blockquote
+    hardBreak: Hard break
+    clearFormat: Clear format
+    undo: Undo
+    redo: Redo
+    defaultHtml: "<h1>Hey!</h1><p>Welcome to this html wysiwyg editor</p>"
+  yaml-to-toml:
+    title: YAML to TOML
+    description: Parse and convert YAML to TOML.
+    inputLabel: Your YAML
+    inputPlaceholder: Paste your YAML here...
+    outputLabel: TOML from your YAML
+    invalidYaml: Provided JSON is not valid.
+  mac-address-generator:
+    title: MAC address generator
+    description: Enter the quantity and prefix. MAC addresses will be generated in your chosen case (uppercase or lowercase).
+    uppercase: Uppercase
+    lowercase: Lowercase
+    none: None
+    copied: MAC addresses copied to the clipboard
+    prefix: "MAC address prefix:"
+    prefixPlaceholder: Set a prefix, e.g. 64:16:7F
+    case: "Case:"
+    separator: "Separator:"
+    quantity: "Quantity:"
+    invalidPartialMac: Invalid partial MAC address
+  json-diff:
+    title: JSON diff
+    description: Compare two JSON objects and get the differences between them.
+    invalidJson: Invalid JSON format
+    leftLabel: Your first JSON
+    leftPlaceholder: Paste your first JSON here...
+    rightLabel: Your JSON to compare
+    rightPlaceholder: Paste your JSON to compare here...
+    onlyShowDifferences: Only show differences
+    jsonsAreTheSame: The provided JSONs are the same
+  jwt-parser:
+    title: JWT parser
+    description: Parse and decode your JSON Web Token (JWT) and display its content.
+    inputLabel: JWT to decode
+    inputPlaceholder: Put your token here...
+    invalidJwt: Invalid JWT
+    header: Header
+    payload: Payload
+    algorithms:
+      HS256: HMAC using SHA-256
+      HS384: HMAC using SHA-384
+      HS512: HMAC using SHA-512
+      RS256: RSASSA-PKCS1-v1_5 using SHA-256
+      RS384: RSASSA-PKCS1-v1_5 using SHA-384
+      RS512: RSASSA-PKCS1-v1_5 using SHA-512
+      ES256: ECDSA using P-256 and SHA-256
+      ES384: ECDSA using P-384 and SHA-384
+      ES512: ECDSA using P-521 and SHA-512
+      PS256: RSASSA-PSS using SHA-256 and MGF1 with SHA-256
+      PS384: RSASSA-PSS using SHA-384 and MGF1 with SHA-384
+      PS512: RSASSA-PSS using SHA-512 and MGF1 with SHA-512
+      none: No digital signature or MAC performed
+    claims:
+      typ: Type
+      alg: Algorithm
+      iss: Issuer
+      sub: Subject
+      aud: Audience
+      exp: Expiration Time
+      nbf: Not Before
+      iat: Issued At
+      jti: JWT ID
+      name: Full name
+      given_name: Given name(s) or first name(s)
+      family_name: Surname(s) or last name(s)
+      middle_name: Middle name(s)
+      nickname: Casual name
+      preferred_username: Shorthand name by which the End-User wishes to be referred to
+      profile: Profile page URL
+      picture: Profile picture URL
+      website: Web page or blog URL
+      email: Preferred e-mail address
+      email_verified: True if the e-mail address has been verified; otherwise false
+      gender: Gender
+      birthdate: Birthday
+      zoneinfo: Time zone
+      locale: Locale
+      phone_number: Preferred telephone number
+      phone_number_verified: True if the phone number has been verified; otherwise false
+      address: Preferred postal address
+      updated_at: Time the information was last updated
+      azp: Authorized party - the party to which the ID Token was issued
+      nonce: Value used to associate a Client session with an ID Token
+      auth_time: Time when the authentication occurred
+      at_hash: Access Token hash value
+      c_hash: Code hash value
+      acr: Authentication Context Class Reference
+      amr: Authentication Methods References
+      sub_jwk: Public key used to check the signature of an ID Token
+      cnf: Confirmation
+      scope: Scope Values
+      client_id: Client Identifier
+      roles: Roles
+      groups: Groups
+  date-converter:
+    title: Date-time converter
+    description: Convert date and time into various formats.
+  phone-parser-and-formatter:
+    title: Phone parser and formatter
+    description: Parse, validate and format phone numbers. Get information about the phone number, like the country code, type, etc.
+    invalidPhoneNumber: Invalid phone number
+    country: Country
+    countryCallingCode: Country calling code
+    isValid: Is valid?
+    isPossible: Is possible?
+    type: Type
+    internationalFormat: International format
+    nationalFormat: National format
+    e164Format: E.164 format
+    rfc3966Format: RFC3966 format
+    defaultCountryCode: "Default country code:"
+    phonePlaceholder: Enter a phone number
+    phoneNumber: "Phone number:"
+    unknown: Unknown
+    types:
+      MOBILE: Mobile
+      FIXED_LINE: Fixed line
+      FIXED_LINE_OR_MOBILE: Fixed line or mobile
+      PERSONAL_NUMBER: Personal number
+      PREMIUM_RATE: Premium rate
+      SHARED_COST: Shared cost
+      TOLL_FREE: Toll free
+      UAN: Universal access number
+      VOICEMAIL: Voicemail
+      VOIP: VoIP
+      PAGER: Pager
+  ipv4-subnet-calculator:
+    title: IPv4 subnet calculator
+    description: Parse your IPv4 CIDR blocks and get all the info you need about your subnet.
+    cannotParse: We cannot parse this address, check the format
+    netmask: Netmask
+    networkAddress: Network address
+    networkMask: Network mask
+    networkMaskBinary: Network mask in binary
+    cidrNotation: CIDR notation
+    wildcardMask: Wildcard mask
+    networkSize: Network size
+    firstAddress: First address
+    lastAddress: Last address
+    broadcastAddress: Broadcast address
+    ipClass: IP class
+    inputLabel: An IPv4 address with or without mask
+    inputPlaceholder: The ipv4 address...
+    previousBlock: Previous block
+    nextBlock: Next block
+    noBroadcast: No broadcast address with this mask
+    unknownClass: Unknown class type
+  og-meta-generator:
+    title: Open graph meta generator
+    description: Generate Open Graph and social media HTML meta tags for your website.
+    yourMetaTags: Your meta tags
+    optionGroups:
+      music: Music
+      video: Video
+    options:
+      website: Website
+      article: Article
+      book: Book
+      profile: Profile
+      musicSong: Song
+      musicAlbum: Music album
+      musicPlaylist: Playlist
+      musicRadioStation: Radio station
+      videoMovie: Movie
+      videoEpisode: Episode
+      videoTvShow: TV show
+      videoOther: Other video
+      summary: Summary
+      summaryLargeImage: Summary with large image
+      application: Application
+      player: Player
+    sections:
+      generalInformation: General information
+      image: Image
+      twitter: Twitter
+      article: Article
+      book: Book
+      albumDetails: Album details
+      playlistDetails: Playlist details
+      radioStationDetails: Radio station details
+      songDetails: Song details
+      profile: Profile
+      videoEpisodeDetails: Video episode details
+      movieDetails: Movie details
+      otherVideoDetails: Other video details
+      tvShowDetails: TV show details
+    fields:
+      Music:
+        label: Music
+        placeholder: ""
+      Video:
+        label: Video
+        placeholder: ""
+      type:
+        label: Page type
+        placeholder: Select the type of your website...
+      description:
+        label: Description
+        placeholder: Enter the description of your website...
+      url:
+        label: Page URL
+        placeholder: Enter the url of your website...
+      image:
+        label: Image url
+        placeholder: The url of your website social image...
+      imageAlt:
+        label: Image alt
+        placeholder: The alternative text of your website social image...
+      imageWidth:
+        label: Width
+        placeholder: Width in px of your website social image...
+      imageHeight:
+        label: Height
+        placeholder: Height in px of your website social image...
+      videoActor:
+        label: Actor
+        placeholder: Name of the actress/actor...
+      videoDirector:
+        label: Director
+        placeholder: Name of the director...
+      videoReleaseDate:
+        label: Release date
+        placeholder: The date the movie was released...
+      musicAlbumDisk:
+        label: Disc
+        placeholder: Which disc of the album this song is on...
+      musicMusician:
+        label: Musician
+        placeholder: The musician that made this song...
+      musicSongDisc:
+        label: Disc
+        placeholder: The same as music:album:disc but in reverse...
+      musicSongTrack:
+        label: Track
+        placeholder: The same as music:album:track but in reverse...
+      twitterCard:
+        label: Card type
+        placeholder: The Twitter card type...
+      twitterSite:
+        label: Site account
+        placeholder: "The name of the Twitter account of the site (ex: {'@'}ittoolsdottech)..."
+      twitterCreator:
+        label: Creator acc.
+        placeholder: "The name of the Twitter account of the creator (ex: {'@'}cthmsst)..."
+      bookReleaseDate:
+        label: Release date
+        placeholder: The date the book was released...
+      musicReleaseDate:
+        label: Release date
+        placeholder: The date the album was released...
+      articlePublishedTime:
+        label: Publishing date
+        placeholder: When the article was first published...
+      articleModifiedTime:
+        label: Modification date
+        placeholder: When the article was last changed...
+      articleExpirationTime:
+        label: Expiration date
+        placeholder: When the article is out of date after...
+      articleSection:
+        label: Section
+        placeholder: A high-level section name. E.g. Technology..
+      profileFirstName:
+        label: First name
+        placeholder: Enter the first name of the person...
+      profileLastName:
+        label: Last name
+        placeholder: Enter the last name of the person...
+      title:
+        label: Title
+        placeholder: Enter the title of your website...
+      videoActorRole:
+        label: Actor role
+        placeholder: The role they played...
+      videoWriter:
+        label: Writer
+        placeholder: Writers of the movie...
+      videoDuration:
+        label: Duration
+        placeholder: The movie's length in seconds...
+      videoTag:
+        label: Tag
+        placeholder: Tag words associated with this movie...
+      musicDuration:
+        label: Duration
+        placeholder: The duration of the song...
+      musicAlbum:
+        label: Album
+        placeholder: The album this song is from...
+      musicAlbumTrack:
+        label: Track
+        placeholder: " Which track this song is..."
+      musicSong:
+        label: Song
+        placeholder: The song on this album...
+      musicCreator:
+        label: Creator
+        placeholder: The creator of this radio station...
+      videoSeries:
+        label: Series
+        placeholder: Which series this episode belongs to...
+      bookAuthor:
+        label: Author
+        placeholder: Who wrote this book...
+      bookIsbn:
+        label: ISBN
+        placeholder: The International Standard Book Number...
+      bookTag:
+        label: Tag
+        placeholder: Tag words associated with this book...
+      articleAuthor:
+        label: Author
+        placeholder: Writers of the article...
+      articleTag:
+        label: Tag
+        placeholder: Tag words associated with this article...
+      profileUsername:
+        label: Username
+        placeholder: Enter the username of the person...
+      profileGender:
+        label: Gender
+        placeholder: Enter the gender of the person...
+  ipv6-ula-generator:
+    title: IPv6 ULA generator
+    description: Generate your own local, non-routable IP addresses for your network according to RFC4193.
+    info: Info
+    infoText: This tool uses the first method suggested by IETF using the current timestamp plus the mac address, sha1 hashed, and the lower 40 bits to generate your random ULA.
+    inputPlaceholder: Type a MAC address
+    inputLabel: "MAC address:"
+    invalidMacAddress: Invalid MAC address
+    ipv6Ula: "IPv6 ULA:"
+    firstRoutableBlock: "First routable block:"
+    lastRoutableBlock: "Last routable block:"
+  hash-text:
+    title: Hash text
+    description: "Hash a text string using the function you need: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 or RIPEMD160."
+    binary: Binary (base 2)
+    hexadecimal: Hexadecimal (base 16)
+    base64: Base64 (base 64)
+    base64url: Base64url (base 64 with url safe chars)
+    inputPlaceholder: Your string to hash...
+    inputLabel: "Your text to hash:"
+    digestEncoding: Digest encoding
+  json-to-toml:
+    title: JSON to TOML
+    description: Parse and convert JSON to TOML.
+    inputLabel: Your JSON
+    inputPlaceholder: Paste your JSON here...
+    outputLabel: TOML from your JSON
+    invalidJson: Provided JSON is not valid.
+  device-information:
+    title: Device information
+    description: Get information about your current device (screen size, pixel ratio, user agent, ...).
+    screen: Screen
+    screenSize: Screen size
+    orientation: Orientation
+    orientationAngle: Orientation angle
+    colorDepth: Color depth
+    pixelRatio: Pixel ratio
+    windowSize: Window size
+    device: Device
+    browserVendor: Browser vendor
+    languages: Languages
+    platform: Platform
+    userAgent: User agent
+    unknown: unknown
+  pdf-signature-checker:
+    title: PDF signature checker
+    description: Verify the signatures of a PDF file. A signed PDF file contains one or more signatures that may be used to determine whether the contents of the file have been altered since the file was signed.
+    uploadTitle: Drag and drop a PDF file here, or click to select a file
+    noSignatures: No signatures found in the provided file.
+    signatureCertificates: "Signature {n} certificates :"
+    certificateName: Certificate {n}
+    validityPeriod: Validity period
+    issuedBy: Issued by
+    issuedTo: Issued to
+    pemCertificate: PEM certificate
+    notBefore: Not before
+    notAfter: Not after
+    commonName: Common name
+    organizationName: Organization name
+    countryName: Country name
+    localityName: Locality name
+    organizationalUnitName: Organizational unit name
+    stateOrProvinceName: State or province name
+    viewPemCert: View PEM cert
+  json-minify:
+    title: JSON minify
+    description: Minify and compress your JSON by removing unnecessary whitespace.
+    inputLabel: Your raw JSON
+    inputPlaceholder: Paste your raw JSON here...
+    outputLabel: Minified version of your JSON
+    invalidJson: Provided JSON is not valid.
+  ulid-generator:
+    title: ULID generator
+    description: Generate a random Universally Unique Lexicographically Sortable Identifier (ULID).
+    raw: Raw
+    copied: ULIDs copied to the clipboard
+    quantity: "Quantity:"
+    format: "Format: "
+  string-obfuscator:
+    title: String obfuscator
+    description: Obfuscate a string (like a secret, an IBAN, or a token) to make it shareable and identifiable without revealing its content.
+    placeholder: Enter string to obfuscate
+    stringToObfuscate: "String to obfuscate:"
+    keepFirst: "Keep first:"
+    keepLast: "Keep last:"
+    keepSpaces: "Keep spaces:"
+  base-converter:
+    title: Integer base converter
+    description: Convert a number between different bases (decimal, hexadecimal, binary, octal, base64, ...).
+    inputNumber: Input number
+    inputNumberPlaceholder: "Put your number here (ex: 42)"
+    inputBase: Input base
+    inputBasePlaceholder: "Put your input base here (ex: 10)"
+    binary: Binary (2)
+    binaryPlaceholder: Binary version will be here...
+    octal: Octal (8)
+    octalPlaceholder: Octal version will be here...
+    decimal: Decimal (10)
+    decimalPlaceholder: Decimal version will be here...
+    hexadecimal: Hexadecimal (16)
+    hexadecimalPlaceholder: Hexadecimal version will be here...
+    base64: Base64 (64)
+    base64Placeholder: Base64 version will be here...
+    custom: " Custom: "
+    customPlaceholder: Base {base} will be here...
+    invalidDigit: Invalid digit "{digit}" for base {base}.
+  yaml-to-json-converter:
+    title: YAML to JSON converter
+    description: Simply convert YAML to JSON with this online live converter.
+    inputLabel: Your YAML
+    inputPlaceholder: Paste your yaml here...
+    outputLabel: JSON from your YAML
+    invalidYaml: Provided YAML is not valid.
+  uuid-generator:
+    title: UUID generator
+    description: A Universally Unique Identifier (UUID) is a 128-bit number used to identify information in computer systems. The number of possible UUIDs is 16^32, which is 2^128 or about 3.4x10^38 (which is a lot!).
+    invalidUuid: Invalid UUID
+    copied: UUIDs copied to the clipboard
+    version: UUID version
+    quantity: Quantity
+    quantityPlaceholder: UUID quantity
+    namespace: Namespace
+    namespacePlaceholder: Namespace
+    name: Name
+    namePlaceholder: Name
+    uuidsPlaceholder: Your uuids
+  ipv4-address-converter:
+    title: IPv4 address converter
+    description: Convert an IP address into decimal, binary, hexadecimal, or even an IPv6 representation of it.
+    decimal: "Decimal:"
+    hexadecimal: "Hexadecimal:"
+    binary: "Binary:"
+    ipv6: "Ipv6:"
+    ipv6Short: "Ipv6 (short):"
+    invalidIpv4: Invalid ipv4 address
+    inputLabel: "The ipv4 address:"
+    inputPlaceholder: The ipv4 address...
+    correctAddressPlaceholder: Set a correct ipv4 address
+  text-statistics:
+    title: Text statistics
+    description: Get information about a text, including the number of characters, the number of words, and its size in bytes.
+    placeholder: Your text...
+    characterCount: Character count
+    wordCount: Word count
+    lineCount: Line count
+    byteSize: Byte size
+  text-to-nato-alphabet:
+    title: Text to NATO alphabet
+    description: Transform text into the NATO phonetic alphabet for oral transmission.
+    copied: NATO alphabet string copied.
+    copyNato: Copy NATO string
+    inputLabel: Your text to convert to NATO phonetic alphabet
+    inputPlaceholder: Put your text here...
+    outputLabel: Your text in NATO phonetic alphabet
+  basic-auth-generator:
+    title: Basic auth generator
+    description: Generate a base64 basic auth header from a username and password.
+    copiedHeader: Header copied to the clipboard
+    username: Username
+    usernamePlaceholder: Your username...
+    password: Password
+    passwordPlaceholder: Your password...
+    authorizationHeader: "Authorization header:"
+    copyHeader: Copy header
+  text-to-unicode:
+    title: Text to Unicode
+    description: Parse and convert text to Unicode and vice versa.
+    textToUnicode: Text to Unicode
+    textPlaceholder: e.g. 'Hello Avengers'
+    textInputLabel: Enter text to convert to unicode
+    unicodeOutputLabel: Unicode from your text
+    unicodeOutputPlaceholder: The unicode representation of your text will be here
+    copyUnicode: Copy unicode to clipboard
+    unicodeToText: Unicode to Text
+    unicodePlaceholder: Input Unicode
+    unicodeInputLabel: Enter unicode to convert to text
+    textOutputLabel: Text from your Unicode
+    textOutputPlaceholder: The text representation of your unicode will be here
+    copyText: Copy text to clipboard
+  ipv4-range-expander:
+    title: IPv4 range expander
+    description: Given a start and an end IPv4 address, this tool calculates a valid IPv4 subnet along with its CIDR notation.
+    startAddress: Start address
+    endAddress: End address
+    addressesInRange: Addresses in range
+    cidr: CIDR
+    invalidIpv4: Invalid ipv4 address
+    startPlaceholder: Start IPv4 address...
+    endPlaceholder: End IPv4 address...
+    invalidCombination: Invalid combination of start and end IPv4 address
+    oldValue: old value
+    newValue: new value
+    switchAddresses: Switch start and end IPv4 address
+    endLowerThanStart: End address must be greater than start address
+  text-diff:
+    title: Text diff
+    description: Compare two texts and see the differences between them.
+    originalText: original text
+    modifiedText: modified text
+  otp-generator:
+    title: OTP code generator
+    description: Generate and validate time-based OTP (one-time password) for multi-factor authentication.
+    secretShouldBeBase32: Secret should be a base32 string
+    pleaseSetSecret: Please set a secret
+    secret: Secret
+    secretPlaceholder: Paste your TOTP secret...
+    generateNewSecret: Generate a new random secret
+    nextIn: Next in {seconds}s
+    openKeyUri: Open Key URI in new tab
+    secretInHexadecimal: Secret in hexadecimal
+    secretInHexPlaceholder: Secret in hex will be displayed here
+    epoch: Epoch
+    epochPlaceholder: Epoch in sec will be displayed here
+    iteration: Iteration
+    count: "Count:"
+    iterationCountPlaceholder: Iteration count will be displayed here
+    iterationCountHexPlaceholder: Iteration count in hex will be displayed here
+    paddedHex: "Padded hex:"
+    previous: Previous
+    currentOtp: Current OTP
+    next: Next
+    copied: Copied !
+    copyPreviousOtp: Copy previous OTP
+    copyCurrentOtp: Copy current OTP
+    copyNextOtp: Copy next OTP
+  url-encoder:
+    title: Encode/decode URL-formatted strings
+    description: Encode text to URL-encoded format (also known as "percent-encoded"), or decode from it.
+    impossibleToParse: Impossible to parse this string
+    copiedEncoded: Encoded string copied to the clipboard
+    copiedDecoded: Decoded string copied to the clipboard
+    encode: Encode
+    yourString: "Your string :"
+    encodePlaceholder: The string to encode
+    encodedLabel: "Your string encoded :"
+    encodedPlaceholder: Your string encoded
+    decode: Decode
+    encodedString: "Your encoded string :"
+    decodePlaceholder: The string to decode
+    decodedLabel: "Your string decoded :"
+    decodedPlaceholder: Your string decoded
+  text-to-binary:
+    title: Text to ASCII binary
+    description: Convert text to its ASCII binary representation and vice versa.
+    invalidBinary: Binary should be a valid ASCII binary string with multiples of 8 bits
+    textToBinary: Text to ASCII binary
+    textPlaceholder: e.g. 'Hello world'
+    textInputLabel: Enter text to convert to binary
+    binaryOutputLabel: Binary from your text
+    binaryOutputPlaceholder: The binary representation of your text will be here
+    copyBinary: Copy binary to clipboard
+    binaryToText: ASCII binary to text
+    binaryPlaceholder: e.g. '01001000 01100101 01101100 01101100 01101111'
+    binaryInputLabel: Enter binary to convert to text
+    textOutputLabel: Text from your binary
+    textOutputPlaceholder: The text representation of your binary will be here
+    copyText: Copy text to clipboard
+  llm-token-counter:
+    title: LLM Token Counter
+    description: Estimate tokens and compare prompt costs across major LLM families in your browser.
+    loadSample: Load sample prompt
+    copySummary: Copy summary
+    copiedSummary: Cost summary copied to the clipboard
+    promptLabel: Prompt or completion text
+    promptPlaceholder: Paste a prompt to estimate tokens and cost...
+    characters: Characters
+    words: Words
+    lines: Lines
+    estimatedTokens: Estimated tokens
+    estimationMethod: "Client-side heuristic: split on whitespace and punctuation, then estimate subword pieces with a 4-character rule similar to common GPT-style tokenizers. Counts are estimates, not official tokenizer output."
+    outputCardTitle: Output tokens and custom rates
+    estimateOutputFromPrompt: Estimate output tokens from the prompt using a multiplier
+    expectedOutputTokens: Expected output tokens
+    outputMultiplier: Output multiplier
+    customInputRate: Custom input $/1M
+    customOutputRate: Custom output $/1M
+    costComparison: Cost comparison
+    pricingNote: "Pricing reference date: {date}. Rates are public list prices in USD per 1 million tokens and can change. Confirm the provider page before budgeting."
+    model: Model
+    input: Input
+    output: Output
+    totalPerRequest: Total / request
+    costPerThousand: Cost / 1,000
+  json-to-types:
+    title: JSON to Types
+    description: Convert JSON into TypeScript, Go, Pydantic, or Zod types without leaving the browser.
+    sampleObject: Sample object
+    sampleArray: Sample array
+    inputLabel: JSON input
+    inputPlaceholder: Paste a JSON object or array...
+    invalidJsonDetail: "Invalid JSON: {message}"
+    outputOptions: Output options
+    target: Target
+    goStruct: Go struct
+    pythonPydantic: Python Pydantic
+    typescriptStyle: TypeScript style
+    rootName: Root type name
+    optionalFields: Optional fields
+    nullableFields: Nullable handling
+    extractNested: Extract nested objects
+    generatedTypes: Generated types
+  curl-to-code:
+    title: cURL to Code
+    description: Convert curl commands into fetch, Axios, or Python requests snippets.
+    sampleGet: Sample GET
+    samplePost: Sample POST JSON
+    inputLabel: curl command
+    inputPlaceholder: Paste a curl command...
+    output: Output
+    fetch: JavaScript fetch
+    pythonRequests: Python requests
+    noCommand: No curl command found.
+    noUrl: Could not find a URL in the curl command.
+  prompt-template-editor:
+    title: Prompt Template Editor
+    description: Fill named prompt template placeholders, preview the result, and compress redundant wording.
+    presets:
+      code-review: Code review
+      support-reply: Support reply
+      seo-brief: SEO brief
+    templateLabel: Prompt template
+    templatePlaceholder: Write a template with named placeholders such as customer_name...
+    variables: Variables
+    noVariables: No placeholder tokens detected yet. Use double curly braces around a variable name.
+    valueFor: Value for {name}
+    renderedTitle: Rendered prompt
+    copyRendered: Copy rendered prompt
+    copiedRendered: Rendered prompt copied to the clipboard
+    compressor: Compressor
+    collapseWhitespace: Collapse redundant whitespace
+    trimTrailingSpaces: Trim trailing spaces
+    collapseBlankLines: Collapse blank lines
+    normalizeMarkdown: Normalize markdown bullets
+    trimFillerPhrases: Trim filler phrases
+    savings: Saved {charactersSaved} character and about {tokensSaved} estimated tokens ({beforeChars} → {afterChars} chars, {beforeTokens} → {afterTokens} tokens). | Saved {charactersSaved} characters and about {tokensSaved} estimated tokens ({beforeChars} → {afterChars} chars, {beforeTokens} → {afterTokens} tokens).
+    copyCompressed: Copy compressed prompt
+    copiedCompressed: Compressed prompt copied to the clipboard
+  utm-link-builder:
+    title: UTM Link Builder
+    description: Build single or bulk campaign URLs with UTM parameters, presets, and CSV export.
+    bulkMode: Bulk mode
+    slugifyValues: Lowercase / slugify UTM values
+    presets:
+      google-ads: Google Ads
+      newsletter: Newsletter
+      twitter: X / Twitter
+      product-hunt: Product Hunt
+      reddit: Reddit
+    baseUrl: Base URL
+    baseUrls: Base URLs (one per line)
+    parameters: UTM parameters
+    campaignRows: Campaign rows
+    removeRow: Remove row
+    addRow: Add campaign row
+    generatedUrls: Generated URLs
+    taggedUrl: Tagged URL
+    copyUrl: Copy URL
+    copyAll: Copy all URLs
+    exportCsv: Export CSV
+    copiedUrls: Generated URLs copied to the clipboard
+    copiedCsv: CSV exported to the clipboard
+    copiedUrl: URL copied to the clipboard
+    enterUrl: Enter a URL.
+    invalidProtocol: URL must start with http:// or https://.
+    invalidUrl: Invalid URL.
+  svg-optimizer-converter:
+    title: SVG Optimizer
+    description: Optimize SVG markup and convert it to React JSX or a data URI in the browser.
+    loadSample: Load sample SVG
+    inputLabel: SVG markup
+    inputPlaceholder: Paste raw SVG here...
+    invalidSvg: Invalid SVG markup.
+    rootMustBeSvg: Root element must be <svg>.
+    optionsTitle: Optimization options
+    stripComments: Strip comments
+    stripXmlDeclaration: Strip XML declaration
+    stripMetadata: Strip metadata
+    stripEditorAttributes: Strip editor attributes
+    collapseWhitespace: Collapse whitespace
+    convertSizeToViewBox: Convert width/height to viewBox
+    previewTitle: Preview and size
+    light: Light
+    dark: Dark
+    checkerboard: Checkerboard
+    sizeSummary: Original {original} → optimized {optimized} ({percent}% saved)
+    outputTitle: Output
+    outputFormat: Output format
+    optimizedSvg: Optimized SVG
+    reactJsx: React JSX / TSX
+    dataUri: Data URI
+    componentName: Component name
+    typescriptProps: TypeScript props
+  ascii-text-drawer:
+    title: ASCII Art Text Generator
+    description: Create ASCII art text with many fonts and styles.
+    yourText: "Your text:"
+    yourTextPlaceholder: Your text to draw
+    font: "Font:"
+    fontPlaceholder: Select font to use
+    width: "Width:"
+    widthPlaceholder: Width of the text
+    asciiArtText: "Ascii Art text:"
+    loadingFont: Loading font...
+    settingsError: Current settings resulted in error.
+  email-normalizer:
+    title: Email normalizer
+    description: Normalize email addresses to a standard format for easier comparison. Useful for deduplication and data cleaning.
+    unableToParse: "Unable to parse email: {email}"
+    copied: Normalized emails copied to the clipboard
+    rawEmails: "Raw emails to normalize:"
+    rawPlaceholder: Put your emails here (one per line)...
+    normalizedEmails: "Normalized emails:"
+    normalizedPlaceholder: Normalized emails will appear here...
+    clearEmails: Clear emails
+    copyNormalized: Copy normalized emails
+  json-to-xml:
+    title: JSON to XML
+    description: Convert JSON to XML.
+    inputLabel: Your JSON content
+    inputPlaceholder: Paste your JSON content here...
+    outputLabel: Converted XML
+    invalidJson: Provided JSON is not valid.
+  xml-to-json:
+    title: XML to JSON
+    description: Convert XML to JSON.
+    inputLabel: Your XML content
+    inputPlaceholder: Paste your XML content here...
+    outputLabel: Converted JSON
+    invalidXml: Provided XML is not valid.
+  markdown-to-html:
+    title: Markdown to HTML
+    description: Convert Markdown to HTML and allow printing as PDF.
+    placeholder: Your Markdown content...
+    markdownToConvert: "Your Markdown to convert:"
+    outputHtml: "Output HTML:"
+    printAsPdf: Print as PDF
+  regex-tester:
+    title: Regex Tester
+    description: Test your regular expressions with sample text.
+    invalidRegex: "Invalid regex: {'{0}'}"
+    regex: Regex
+    regexToTest: "Regex to test:"
+    regexPlaceholder: Put the regex to test
+    globalSearch: Global search.
+    globalSearchTitle: Global search
+    caseInsensitive: Case-insensitive search.
+    caseInsensitiveTitle: Case-insensitive search
+    multiline: Multiline
+    multilineTitle: Allows ^ and $ to match next to newline characters.
+    singleline: Singleline
+    singlelineTitle: Allows . to match newline characters.
+    unicode: Unicode
+    unicodeTitle: Unicode; treat a pattern as a sequence of Unicode code points.
+    unicodeSets: Unicode Sets
+    unicodeSetsTitle: An upgrade to the u mode with more Unicode features.
+    textToMatch: "Text to match:"
+    textPlaceholder: Put the text to match
+    matches: Matches
+    sampleMatchingText: Sample matching text
+    regexDiagram: Regex Diagram
+    seeCheatsheet: See Regular Expression Cheatsheet
+    indexInText: Index in text
+    value: Value
+    captures: Captures
+    groups: Groups
+    noMatch: No match
+  regex-memo:
+    title: Regex cheatsheet
+    description: JavaScript regular expression cheatsheet.
+  safelink-decoder:
+    title: Outlook Safelink decoder
+    description: Decode Outlook SafeLink links.
+    inputPlaceholder: Your input Outlook SafeLink Url...
+    inputLabel: "Your input Outlook SafeLink Url:"
+    outputLabel: "Output decoded URL:"
+    invalidUrl: "Error: Invalid SafeLinks URL provided"
+  date-time-converter:
+    invalidDate: Invalid date...
+    invalidDateForFormat: This date is invalid for this format
+    placeholder: Put your date string here...
+    jsLocaleDateString: JS locale date string
+    iso8601: ISO 8601
+    iso9075: ISO 9075
+    rfc3339: RFC 3339
+    rfc7231: RFC 7231
+    unixTimestamp: Unix timestamp
+    timestamp: Timestamp
+    utcFormat: UTC format
+    mongoObjectId: Mongo ObjectID
+    excelDateTime: Excel date/time
+  llm-json-fixer:
+    title: Dirty JSON Fixer
+    description: Repair malformed JSON from LLM output, including Markdown fences, comments, trailing commas, and truncated streams.
+    sampleFenced: Fenced JSON sample
+    samplePython: Python dict sample
+    sampleTruncated: Truncated stream sample
+    inputLabel: Dirty JSON or model output
+    inputPlaceholder: Paste LLM output, Markdown-fenced JSON, or a Python-style dict...
+    autoClose: Auto-close truncated brackets and strings
+    outputStyle: Output style
+    indent2: Pretty print (2 spaces)
+    indent4: Pretty print (4 spaces)
+    minify: Minify
+    outputTitle: Repaired JSON
+    logTitle: Repair log
+    emptyLog: Paste model output to see the repair log.
+    parseError: "Could not parse JSON: {message} (line {line}, column {column})"
+    log:
+      extract: Extracted JSON from Markdown fences or surrounding prose.
+      comments: Removed single-line and block comments outside of strings.
+      quotes: Converted single-quoted keys and strings to double quotes.
+      keys: Quoted unquoted object keys.
+      commas: Removed trailing commas before {'}'} or ].
+      python: Replaced Python True, False, and None literals.
+      autoclose: Closed truncated strings, arrays, or objects.
+      valid: Input was already valid JSON. Pretty-printed the document.
+  llm-schema-generator:
+    title: LLM Schema Generator
+    description: Turn sample JSON into OpenAI, Anthropic, Gemini, and JSON Schema definitions for structured outputs.
+    sampleLead: Lead extraction sample
+    sampleTicket: Support ticket sample
+    sampleWeather: Weather tool sample
+    inputLabel: Sample JSON
+    inputPlaceholder: Paste a JSON object or array...
+    invalidJsonDetail: "Invalid JSON: {message}"
+    needObject: Sample JSON must be an object or array for schema generation.
+    optionsTitle: Schema options
+    nameLabel: Schema name
+    descriptionLabel: Schema description
+    allRequired: Make all fields required
+    strictMode: Disallow additionalProperties (strict mode)
+    allowNullable: Allow nullable fields
+    formatLabel: Output format
+    formatOpenai: OpenAI Structured Outputs
+    formatAnthropic: Anthropic Claude Tool
+    formatGemini: Google Gemini responseSchema
+    formatJsonSchema: JSON Schema Draft 2020-12
+  sse-stream-parser:
+    title: SSE Stream Parser
+    description: Reconstruct assistant text, tool calls, and event timelines from raw Server-Sent Events logs.
+    sampleOpenai: OpenAI chat stream sample
+    sampleAnthropic: Anthropic messages sample
+    sampleGeneric: Generic SSE sample
+    inputLabel: Raw SSE log
+    inputPlaceholder: Paste data frames from an AI API or backend stream...
+    viewReconstructed: Reconstructed output
+    viewEvents: Parsed events
+    copyReconstructed: Copy reconstructed text
+    copyEvents: Copy parsed JSON
+    copied: Stream output copied to the clipboard
+    filterLabel: Filter events
+    filterPlaceholder: Filter by event type, id, or payload...
+    emptyData: (empty data)
+    protocol: Protocol
+    done: Done
+    frames: Frames
+    assistantText: "Assistant text:"
+    emptyText: (empty)
+    reasoning: "Reasoning:"
+    toolCalls: "Tool calls:"
+    unnamed: (unnamed)
+    usage: "Usage:"
+    yes: yes
+    no: no
+  mcp-config-validator:
+    title: MCP Config Validator
+    description: Validate, lint, and build MCP JSON configs for Cursor, Claude Desktop, and remote servers.
+    templateCursor: Cursor template
+    templateClaude: Claude Desktop template
+    templateUvx: Stdio uvx template
+    templateHttp: Remote HTTP template
+    inputLabel: MCP config JSON
+    inputPlaceholder: Paste mcp.json, claude_desktop_config.json, or .cursor/mcp.json...
+    format: Format JSON
+    resultTitle: Validation result
+    valid: Config looks valid.
+    invalid: Config has errors.
+    noIssues: No issues found.
+    levelError: "Error"
+    levelWarning: "Warning"
+    builderTitle: Quick server builder
+    serverName: Server name
+    transport: Transport
+    transportStdio: Stdio
+    transportHttp: HTTP / SSE
+    command: Command
+    args: Arguments (space separated)
+    env: Env JSON object
+    url: Server URL
+    addServer: Add server to config
+    mergeError: "Could not merge server: {message}"
+    issueEmpty: Config is empty.
+    issueTopObject: Top-level value must be an object.
+    issueMissingServers: Top-level mcpServers object is required.
+    issueStringMap: "{path} must be an object of string values."
+    issueStringValue: "{path} must be a string."
+    issueSecret: "{path} looks like a hardcoded secret. Prefer an environment placeholder."
+    issueServerObject: "{path} must be an object."
+    issueTransport: "{path} needs either command (stdio) or url (http/sse)."
+    issueCommand: "{path} must be a non-empty string."
+    issueArgs: "{path} must be an array of strings."
+    issueUrl: "{path} must be a valid http or https URL."
+common:
+  copy: Copy
+  copied: Copied!
+  copyToClipboard: Copy to clipboard
+  copiedToClipboard: Copied to the clipboard
+  refresh: Refresh
+  input: Input
+  inputPlaceholder: Input...
+  output: Output
+  inputText: Input text
+  search: Search...
+  selectOption: Select an option
+  noResults: No results found
+  dropFiles: Drag and drop files here, or click to select files
+  or: or
+  browseFiles: Browse files
+  sponsored: Sponsored
+  proTips: "{name} Pro tips"
+  proTipsBody: Need a faster workflow? Bookmark this tool and keep every conversion private in your browser.
+  yes: Yes
+  no: No
+  na: N/A
+  download: Download

@@ -1,0 +1,7 @@
+services:
+  web:
+    image: ${GHCR_IMAGE:?Set GHCR_IMAGE to the GHCR image tag to pull}
+    container_name: devtoolsai
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
